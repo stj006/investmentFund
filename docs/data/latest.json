@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "data_as_of": "2026-12-04",
-  "generated_at": "2026-12-04T14:02:24",
+  "generated_at": "2026-12-05T14:02:26",
   "portfolio": {
-    "total_market_value": 16457.45,
+    "total_market_value": 16448.33,
     "total_cost_value": 18444.41,
-    "total_unrealized_pnl": -1986.96,
-    "total_unrealized_pnl_pct": -10.77,
-    "estimated_daily_pct": -0.96,
+    "total_unrealized_pnl": -1996.08,
+    "total_unrealized_pnl_pct": -10.82,
+    "estimated_daily_pct": -1.26,
     "vs_benchmark_daily_pct": null,
     "positions": [
       {
@@ -23,7 +23,7 @@
         "unrealized_pnl": -257.33,
         "unrealized_pnl_pct": -4.58,
         "daily_growth_pct": -0.97,
-        "weight_pct": 32.57
+        "weight_pct": 32.59
       },
       {
         "fund_code": "002900",
@@ -53,7 +53,7 @@
         "unrealized_pnl": -825.18,
         "unrealized_pnl_pct": -12.27,
         "daily_growth_pct": -1.27,
-        "weight_pct": 35.86
+        "weight_pct": 35.88
       },
       {
         "fund_code": "004253",
@@ -61,14 +61,14 @@
         "channel": "支付宝",
         "shares": 950.45,
         "cost_per_share": 3.1564,
-        "unit_nav": 2.7616,
-        "nav_date": "2026-12-03",
-        "market_value": 2624.76,
+        "unit_nav": 2.752,
+        "nav_date": "2026-12-04",
+        "market_value": 2615.64,
         "cost_value": 3000.0,
-        "unrealized_pnl": -375.24,
-        "unrealized_pnl_pct": -12.51,
-        "daily_growth_pct": 1.57,
-        "weight_pct": 15.95
+        "unrealized_pnl": -384.36,
+        "unrealized_pnl_pct": -12.81,
+        "daily_growth_pct": -0.35,
+        "weight_pct": 15.9
       },
       {
         "fund_code": "020290",
@@ -83,7 +83,7 @@
         "unrealized_pnl": -498.83,
         "unrealized_pnl_pct": -16.63,
         "daily_growth_pct": -2.79,
-        "weight_pct": 15.2
+        "weight_pct": 15.21
       }
     ]
   },
@@ -151,7 +151,7 @@
     }
   ],
   "advice": {
-    "market_summary": "AI 建议生成失败，已降级为仅规则扫描。原因：RuntimeError: LLM 请求失败（已重试 3 次）: Error code: 402 - Insufficient Balance (request_id: 389ee1f9-8dec-4074-beaa-aed2f47bb8af)",
+    "market_summary": "AI 建议生成失败，已降级为仅规则扫描。原因：RuntimeError: LLM 请求失败（已重试 3 次）: Error code: 402 - Insufficient Balance (request_id: f134535e-6bcb-4052-b814-0b1c0c5509c3)",
     "overall_risk_level": "medium",
     "actions": [],
     "switch_candidates": [],
@@ -180,6 +180,46 @@
     ],
     "news_digest": [
       {
+        "keyword": "人工智能",
+        "title": "人工智能应用开发主体扩容，服务供给能力持续增强",
+        "published_at": "2026-12-05 16:28:00",
+        "source": "南方都市报",
+        "url": "http://finance.eastmoney.com/a/202612053948431970.html",
+        "content_preview": "近日，“智赋万企”人工智能赋能中小企业全国行活动通知发布，提出到2028年底举办不少于1000场次供需对接活动，累计服务不少于2万家中小企业。政策把服务商与需求方放到同一张桌上，中小企业的应用落地有了更具体的路径。 中小企业用人工智能，难…",
+        "summary": "近日，“智赋万企”人工智能赋能中小企业全国行活动通知发布，提出到2028年底举办不少于1000场次供需对接活动，累计服务不少于2万家中小企业。政策把服务商与需求方放到同一张桌上，中小企业的应用落地有了更具体的路径。 中小企业用人工智能，难…",
+        "summary_source": "preview"
+      },
+      {
+        "keyword": "人工智能",
+        "title": "人工智能打开中国中亚合作新空间",
+        "published_at": "2026-12-05 13:50:00",
+        "source": "中国证券报·中证网",
+        "url": "http://finance.eastmoney.com/a/202612053948413577.html",
+        "content_preview": "12月2日，在江苏南京举办的第十三届中国－中亚合作论坛人工智能平行论坛上，围绕“数智赋能携手合作发展”，中国与中亚五国的官员、学者、企业家齐聚一堂，共话人工智能合作新空间。 今年7月，中国倡议成立世界人工智能合作组织，中亚多国积极响应，成…",
+        "summary": "12月2日，在江苏南京举办的第十三届中国－中亚合作论坛人工智能平行论坛上，围绕“数智赋能携手合作发展”，中国与中亚五国的官员、学者、企业家齐聚一堂，共话人工智能合作新空间。 今年7月，中国倡议成立世界人工智能合作组织，中亚多国积极响应，成…",
+        "summary_source": "preview"
+      },
+      {
+        "keyword": "消费",
+        "title": "跨年迎新消费季开场，AI新场景与冬日市集共燃跨年消费",
+        "published_at": "2026-12-05 10:05:14",
+        "source": "上观新闻",
+        "url": "http://finance.eastmoney.com/a/202612053948382527.html",
+        "content_preview": "品牌快闪和年终促销把消费场景延伸至户外空间与场内品牌。",
+        "summary": "品牌快闪和年终促销把消费场景延伸至户外空间与场内品牌。",
+        "summary_source": "preview"
+      },
+      {
+        "keyword": "创新药",
+        "title": "掘金创新药：全球化兑现成关键词",
+        "published_at": "2026-12-05 04:37:55",
+        "source": "中国经营网",
+        "url": "http://finance.eastmoney.com/a/202612053948157491.html",
+        "content_preview": "他预计，2027年行业会有创新药的关键性临床数据陆续揭晓，许多产品的适应证在海外获批并陆续进入商业化阶段，开始逐渐为创新药企贡献利润。目前，在资本市场上，受流动性、筹码结构等因素影响，部分创新药企的估值未获得充分定价。",
+        "summary": "他预计，2027年行业会有创新药的关键性临床数据陆续揭晓，许多产品的适应证在海外获批并陆续进入商业化阶段，开始逐渐为创新药企贡献利润。目前，在资本市场上，受流动性、筹码结构等因素影响，部分创新药企的估值未获得充分定价。",
+        "summary_source": "preview"
+      },
+      {
         "keyword": "半导体",
         "title": "这家半导体公司IPO，终止",
         "published_at": "2026-12-04 20:46:45",
@@ -191,12 +231,12 @@
       },
       {
         "keyword": "人工智能",
-        "title": "黄鸿恩：以工艺跨界和人工智能赋能黄金产业",
-        "published_at": "2026-12-04 20:01:06",
-        "source": "中国财富网",
-        "url": "http://finance.eastmoney.com/a/202612043947858840.html",
-        "content_preview": "针对这两道坎，西普尼选择“两条腿走路”：用工艺跨界破产品之困，用人工智能破经营之困。",
-        "summary": "针对这两道坎，西普尼选择“两条腿走路”：用工艺跨界破产品之困，用人工智能破经营之困。",
+        "title": "我国出台“人工智能+自然资源”实施意见：到2030年，人工智能深度融入自然资源管理全链条",
+        "published_at": "2026-12-04 18:44:00",
+        "source": "海报新闻",
+        "url": "http://finance.eastmoney.com/a/202612043948077886.html",
+        "content_preview": "但目前各地人工智能开发与应用大都在探索阶段，存在人工智能技术布局分散、成果转化效能不高、场景适配程度不足等问题，跨区域、跨业务协同和共性能力共建共享仍有待加强。",
+        "summary": "但目前各地人工智能开发与应用大都在探索阶段，存在人工智能技术布局分散、成果转化效能不高、场景适配程度不足等问题，跨区域、跨业务协同和共性能力共建共享仍有待加强。",
         "summary_source": "preview"
       },
       {
@@ -230,36 +270,6 @@
         "summary_source": "preview"
       },
       {
-        "keyword": "人工智能",
-        "title": "基础教育稳慎推进人工智能应用，不是不用",
-        "published_at": "2026-12-04 14:48:15",
-        "source": "界面新闻",
-        "url": "http://finance.eastmoney.com/a/202612043947622829.html",
-        "content_preview": "学校可以开展智能教学的“双师模式”，由线上教师负责人工智能知识讲授，学校教师带领学生开展人工智能教育实践，在双向互动的基础上发展学生的人工智能素养。",
-        "summary": "学校可以开展智能教学的“双师模式”，由线上教师负责人工智能知识讲授，学校教师带领学生开展人工智能教育实践，在双向互动的基础上发展学生的人工智能素养。",
-        "summary_source": "preview"
-      },
-      {
-        "keyword": "消费",
-        "title": "消费板块早盘拉升，消费ETF易方达（159798）标的指数半日涨超1%",
-        "published_at": "2026-12-04 12:39:10",
-        "source": "每日经济新闻",
-        "url": "http://finance.eastmoney.com/a/202612043947562718.html",
-        "content_preview": "12月4日早盘，消费板块拉升，截至午间收盘，中证消费50指数上涨1.1%，中证港股通消费主题指数下跌0.1%。",
-        "summary": "12月4日早盘，消费板块拉升，截至午间收盘，中证消费50指数上涨1.1%，中证港股通消费主题指数下跌0.1%。",
-        "summary_source": "preview"
-      },
-      {
-        "keyword": "人工智能",
-        "title": "“人工智能+”畅通物流微循环",
-        "published_at": "2026-12-04 05:55:19",
-        "source": "经济日报",
-        "url": "http://finance.eastmoney.com/a/202612043946981543.html",
-        "content_preview": "今年8月，国家发展改革委、交通运输部联合印发《物流网建设实施方案》，明确提出鼓励发展基于设施设备运行数据、货物流转信息数据的物流领域人工智能大模型，促进实现“人工智能+”物流综合调度。 在政策东风下，数字货运平台正成为织密现代物流“软联通…",
-        "summary": "今年8月，国家发展改革委、交通运输部联合印发《物流网建设实施方案》，明确提出鼓励发展基于设施设备运行数据、货物流转信息数据的物流领域人工智能大模型，促进实现“人工智能+”物流综合调度。 在政策东风下，数字货运平台正成为织密现代物流“软联通…",
-        "summary_source": "preview"
-      },
-      {
         "keyword": "半导体",
         "title": "美股半导体板块持续攀升 费城半导体指数涨3%",
         "published_at": "2026-12-03 23:52:51",
@@ -287,16 +297,6 @@
         "url": "http://finance.eastmoney.com/a/202612033946333040.html",
         "content_preview": "三生国健、信诺维涨超10%，前沿生物、益方生物、君实生物、热景生物、神州细胞、泽璟制药、粤万年青等跟涨。",
         "summary": "三生国健、信诺维涨超10%，前沿生物、益方生物、君实生物、热景生物、神州细胞、泽璟制药、粤万年青等跟涨。",
-        "summary_source": "preview"
-      },
-      {
-        "keyword": "创新药",
-        "title": "全球创新药交易额逼近历史高位 恒生创新药ETF华泰柏瑞涨超2.49%",
-        "published_at": "2026-12-03 09:51:23",
-        "source": "东方财富Choice数据",
-        "url": "http://finance.eastmoney.com/a/202612033946390781.html",
-        "content_preview": "恒生创新药ETF华泰柏瑞（520500）跟踪恒生创新药指数，覆盖港股创新药龙头，为投资者提供港股创新药资产配置工具。",
-        "summary": "恒生创新药ETF华泰柏瑞（520500）跟踪恒生创新药指数，覆盖港股创新药龙头，为投资者提供港股创新药资产配置工具。",
         "summary_source": "preview"
       }
     ],
@@ -354,12 +354,12 @@
           "code": "004253",
           "trend": "downtrend_intact",
           "trend_label": "下降趋势未转强（大跌后小弹）",
-          "hint": "近90日跌约17.4%，自低点仅反弹3.7%（小弹），趋势心法：下降未转强，不宜急于抄底或换入同主题，优先风控。",
+          "hint": "近90日跌约17.7%，自低点仅反弹3.3%（小弹），趋势心法：下降未转强，不宜急于抄底或换入同主题，优先风控。",
           "lookback_days": 90,
-          "data_points": 58,
-          "period_return_pct": -17.44,
-          "drawdown_from_peak_pct": -17.72,
-          "bounce_from_trough_pct": 3.71
+          "data_points": 59,
+          "period_return_pct": -17.72,
+          "drawdown_from_peak_pct": -18.01,
+          "bounce_from_trough_pct": 3.35
         },
         {
           "name": "国泰中证机器人ETF联接C",
@@ -377,7 +377,7 @@
       "benchmark": null
     },
     "skipped": true,
-    "skip_reason": "LLM 失败已降级: LLM 请求失败（已重试 3 次）: Error code: 402 - Insufficient Balance (request_id: 389ee1f9-8dec-4074-beaa-aed2f47bb8af)",
+    "skip_reason": "LLM 失败已降级: LLM 请求失败（已重试 3 次）: Error code: 402 - Insufficient Balance (request_id: f134535e-6bcb-4052-b814-0b1c0c5509c3)",
     "model": "deepseek-v4-flash"
   },
   "market_flow": {
@@ -409,7 +409,7 @@
     "horizon": "1-2周",
     "overall_bias": "neutral",
     "capital_flow_view": "今日未能获取完整资金流数据。",
-    "policy_event_view": "这家半导体公司IPO，终止；黄鸿恩：以工艺跨界和人工智能赋能黄金产业；消费板块逆市走强，消费ETF易方达（159798）标的指数涨近2%",
+    "policy_event_view": "人工智能应用开发主体扩容，服务供给能力持续增强；人工智能打开中国中亚合作新空间；跨年迎新消费季开场，AI新场景与冬日市集共燃跨年消费",
     "theme_outlook": [],
     "key_risks": [
       "数据不完整时方向判断可靠性下降"
@@ -417,7 +417,7 @@
     "confidence": 0.35,
     "disclaimer": "以上仅为信息整理与方向研判，不构成投资建议。",
     "skipped": true,
-    "skip_reason": "LLM 方向分析失败: LLM 请求失败（已重试 3 次）: Error code: 402 - Insufficient Balance (request_id: cf91792d-7bde-40d9-83db-2faac70ca95e)",
+    "skip_reason": "LLM 方向分析失败: LLM 请求失败（已重试 3 次）: Error code: 402 - Insufficient Balance (request_id: fd73be1b-d4fe-48c9-9097-7272a766eaf7)",
     "model": null
   },
   "flow_trends": {
@@ -460,6 +460,244 @@
   "charts": {
     "lookback_days": 90,
     "fund_return_indexed": {
+      "110020": [
+        {
+          "date": "2026-09-07",
+          "value": 100.0
+        },
+        {
+          "date": "2026-09-08",
+          "value": 99.66
+        },
+        {
+          "date": "2026-09-09",
+          "value": 99.96
+        },
+        {
+          "date": "2026-09-10",
+          "value": 99.51
+        },
+        {
+          "date": "2026-09-11",
+          "value": 98.73
+        },
+        {
+          "date": "2026-09-14",
+          "value": 98.11
+        },
+        {
+          "date": "2026-09-15",
+          "value": 97.5
+        },
+        {
+          "date": "2026-09-16",
+          "value": 98.15
+        },
+        {
+          "date": "2026-09-17",
+          "value": 97.74
+        },
+        {
+          "date": "2026-09-18",
+          "value": 98.74
+        },
+        {
+          "date": "2026-09-21",
+          "value": 99.41
+        },
+        {
+          "date": "2026-09-22",
+          "value": 99.54
+        },
+        {
+          "date": "2026-09-23",
+          "value": 98.98
+        },
+        {
+          "date": "2026-09-24",
+          "value": 97.38
+        },
+        {
+          "date": "2026-09-28",
+          "value": 95.34
+        },
+        {
+          "date": "2026-09-29",
+          "value": 95.44
+        },
+        {
+          "date": "2026-09-30",
+          "value": 95.72
+        },
+        {
+          "date": "2026-10-08",
+          "value": 94.73
+        },
+        {
+          "date": "2026-10-09",
+          "value": 94.88
+        },
+        {
+          "date": "2026-10-12",
+          "value": 94.28
+        },
+        {
+          "date": "2026-10-13",
+          "value": 94.03
+        },
+        {
+          "date": "2026-10-14",
+          "value": 92.82
+        },
+        {
+          "date": "2026-10-15",
+          "value": 91.74
+        },
+        {
+          "date": "2026-10-16",
+          "value": 91.86
+        },
+        {
+          "date": "2026-10-19",
+          "value": 91.97
+        },
+        {
+          "date": "2026-10-20",
+          "value": 91.48
+        },
+        {
+          "date": "2026-10-21",
+          "value": 90.69
+        },
+        {
+          "date": "2026-10-22",
+          "value": 89.12
+        },
+        {
+          "date": "2026-10-23",
+          "value": 90.62
+        },
+        {
+          "date": "2026-10-26",
+          "value": 90.6
+        },
+        {
+          "date": "2026-10-27",
+          "value": 89.51
+        },
+        {
+          "date": "2026-10-28",
+          "value": 90.21
+        },
+        {
+          "date": "2026-10-29",
+          "value": 89.33
+        },
+        {
+          "date": "2026-10-30",
+          "value": 88.16
+        },
+        {
+          "date": "2026-11-02",
+          "value": 88.82
+        },
+        {
+          "date": "2026-11-03",
+          "value": 88.65
+        },
+        {
+          "date": "2026-11-04",
+          "value": 90.6
+        },
+        {
+          "date": "2026-11-05",
+          "value": 90.85
+        },
+        {
+          "date": "2026-11-06",
+          "value": 89.65
+        },
+        {
+          "date": "2026-11-09",
+          "value": 89.69
+        },
+        {
+          "date": "2026-11-10",
+          "value": 89.75
+        },
+        {
+          "date": "2026-11-11",
+          "value": 90.1
+        },
+        {
+          "date": "2026-11-12",
+          "value": 89.43
+        },
+        {
+          "date": "2026-11-13",
+          "value": 88.84
+        },
+        {
+          "date": "2026-11-16",
+          "value": 88.09
+        },
+        {
+          "date": "2026-11-17",
+          "value": 88.01
+        },
+        {
+          "date": "2026-11-18",
+          "value": 88.16
+        },
+        {
+          "date": "2026-11-19",
+          "value": 88.18
+        },
+        {
+          "date": "2026-11-20",
+          "value": 87.53
+        },
+        {
+          "date": "2026-11-23",
+          "value": 87.65
+        },
+        {
+          "date": "2026-11-24",
+          "value": 87.76
+        },
+        {
+          "date": "2026-11-25",
+          "value": 86.38
+        },
+        {
+          "date": "2026-11-26",
+          "value": 86.42
+        },
+        {
+          "date": "2026-11-27",
+          "value": 89.89
+        },
+        {
+          "date": "2026-11-30",
+          "value": 90.95
+        },
+        {
+          "date": "2026-12-01",
+          "value": 90.29
+        },
+        {
+          "date": "2026-12-02",
+          "value": 90.16
+        },
+        {
+          "date": "2026-12-03",
+          "value": 89.82
+        },
+        {
+          "date": "2026-12-04",
+          "value": 88.68
+        }
+      ],
       "012737": [
         {
           "date": "2026-09-07",
@@ -930,6 +1168,10 @@
         {
           "date": "2026-12-03",
           "value": 82.56
+        },
+        {
+          "date": "2026-12-04",
+          "value": 82.28
         }
       ],
       "020290": [
@@ -1168,244 +1410,6 @@
         {
           "date": "2026-12-04",
           "value": 88.43
-        }
-      ],
-      "110020": [
-        {
-          "date": "2026-09-07",
-          "value": 100.0
-        },
-        {
-          "date": "2026-09-08",
-          "value": 99.66
-        },
-        {
-          "date": "2026-09-09",
-          "value": 99.96
-        },
-        {
-          "date": "2026-09-10",
-          "value": 99.51
-        },
-        {
-          "date": "2026-09-11",
-          "value": 98.73
-        },
-        {
-          "date": "2026-09-14",
-          "value": 98.11
-        },
-        {
-          "date": "2026-09-15",
-          "value": 97.5
-        },
-        {
-          "date": "2026-09-16",
-          "value": 98.15
-        },
-        {
-          "date": "2026-09-17",
-          "value": 97.74
-        },
-        {
-          "date": "2026-09-18",
-          "value": 98.74
-        },
-        {
-          "date": "2026-09-21",
-          "value": 99.41
-        },
-        {
-          "date": "2026-09-22",
-          "value": 99.54
-        },
-        {
-          "date": "2026-09-23",
-          "value": 98.98
-        },
-        {
-          "date": "2026-09-24",
-          "value": 97.38
-        },
-        {
-          "date": "2026-09-28",
-          "value": 95.34
-        },
-        {
-          "date": "2026-09-29",
-          "value": 95.44
-        },
-        {
-          "date": "2026-09-30",
-          "value": 95.72
-        },
-        {
-          "date": "2026-10-08",
-          "value": 94.73
-        },
-        {
-          "date": "2026-10-09",
-          "value": 94.88
-        },
-        {
-          "date": "2026-10-12",
-          "value": 94.28
-        },
-        {
-          "date": "2026-10-13",
-          "value": 94.03
-        },
-        {
-          "date": "2026-10-14",
-          "value": 92.82
-        },
-        {
-          "date": "2026-10-15",
-          "value": 91.74
-        },
-        {
-          "date": "2026-10-16",
-          "value": 91.86
-        },
-        {
-          "date": "2026-10-19",
-          "value": 91.97
-        },
-        {
-          "date": "2026-10-20",
-          "value": 91.48
-        },
-        {
-          "date": "2026-10-21",
-          "value": 90.69
-        },
-        {
-          "date": "2026-10-22",
-          "value": 89.12
-        },
-        {
-          "date": "2026-10-23",
-          "value": 90.62
-        },
-        {
-          "date": "2026-10-26",
-          "value": 90.6
-        },
-        {
-          "date": "2026-10-27",
-          "value": 89.51
-        },
-        {
-          "date": "2026-10-28",
-          "value": 90.21
-        },
-        {
-          "date": "2026-10-29",
-          "value": 89.33
-        },
-        {
-          "date": "2026-10-30",
-          "value": 88.16
-        },
-        {
-          "date": "2026-11-02",
-          "value": 88.82
-        },
-        {
-          "date": "2026-11-03",
-          "value": 88.65
-        },
-        {
-          "date": "2026-11-04",
-          "value": 90.6
-        },
-        {
-          "date": "2026-11-05",
-          "value": 90.85
-        },
-        {
-          "date": "2026-11-06",
-          "value": 89.65
-        },
-        {
-          "date": "2026-11-09",
-          "value": 89.69
-        },
-        {
-          "date": "2026-11-10",
-          "value": 89.75
-        },
-        {
-          "date": "2026-11-11",
-          "value": 90.1
-        },
-        {
-          "date": "2026-11-12",
-          "value": 89.43
-        },
-        {
-          "date": "2026-11-13",
-          "value": 88.84
-        },
-        {
-          "date": "2026-11-16",
-          "value": 88.09
-        },
-        {
-          "date": "2026-11-17",
-          "value": 88.01
-        },
-        {
-          "date": "2026-11-18",
-          "value": 88.16
-        },
-        {
-          "date": "2026-11-19",
-          "value": 88.18
-        },
-        {
-          "date": "2026-11-20",
-          "value": 87.53
-        },
-        {
-          "date": "2026-11-23",
-          "value": 87.65
-        },
-        {
-          "date": "2026-11-24",
-          "value": 87.76
-        },
-        {
-          "date": "2026-11-25",
-          "value": 86.38
-        },
-        {
-          "date": "2026-11-26",
-          "value": 86.42
-        },
-        {
-          "date": "2026-11-27",
-          "value": 89.89
-        },
-        {
-          "date": "2026-11-30",
-          "value": 90.95
-        },
-        {
-          "date": "2026-12-01",
-          "value": 90.29
-        },
-        {
-          "date": "2026-12-02",
-          "value": 90.16
-        },
-        {
-          "date": "2026-12-03",
-          "value": 89.82
-        },
-        {
-          "date": "2026-12-04",
-          "value": 88.68
         }
       ],
       "002900": [
@@ -3306,7 +3310,7 @@
       },
       {
         "date": "2026-12-04",
-        "value": 74.96
+        "value": 89.14
       }
     ],
     "portfolio_market_value": [
@@ -3544,7 +3548,7 @@
       },
       {
         "date": "2026-12-04",
-        "value": 13832.69
+        "value": 16448.33
       }
     ],
     "benchmark_return_indexed": [],
@@ -3638,13 +3642,13 @@
     "core_target_pct": 60.0,
     "satellite_target_pct": 40.0,
     "hedge_target_pct": 0.0,
-    "core_actual_pct": 36.28,
-    "core_broad_actual_pct": 35.86,
+    "core_actual_pct": 36.3,
+    "core_broad_actual_pct": 35.88,
     "core_growth_actual_pct": 0.42,
-    "satellite_actual_pct": 63.72,
+    "satellite_actual_pct": 63.7,
     "hedge_actual_pct": 0.0,
     "unclassified_pct": 0.0,
-    "managed_market_value": 16457.46,
+    "managed_market_value": 16448.34,
     "excluded_market_value": 0.0,
     "exclude_hedge_from_allocation": true,
     "rebalance_threshold_pct": 5.0,
@@ -3664,22 +3668,22 @@
       "total_target_pct": 40.0,
       "primary_target_pct": 25.0,
       "secondary_target_pct": 15.0,
-      "total_actual_pct": 63.72,
-      "primary_actual_pct": 32.57,
-      "secondary_actual_pct": 15.95,
-      "overflow_pct": 15.2,
+      "total_actual_pct": 63.7,
+      "primary_actual_pct": 32.59,
+      "secondary_actual_pct": 15.9,
+      "overflow_pct": 15.21,
       "primary": {
         "fund_code": "012737",
         "fund_name": "广发创新药产业ETF联接A",
         "market_value": 5360.12,
-        "managed_pct": 32.57,
+        "managed_pct": 32.59,
         "slot": "primary"
       },
       "secondary": {
         "fund_code": "004253",
         "fund_name": "国泰黄金ETF联接C",
-        "market_value": 2624.76,
-        "managed_pct": 15.95,
+        "market_value": 2615.64,
+        "managed_pct": 15.9,
         "slot": "secondary"
       },
       "others": [
@@ -3687,7 +3691,7 @@
           "fund_code": "020290",
           "fund_name": "国泰中证机器人ETF联接C",
           "market_value": 2501.17,
-          "managed_pct": 15.2,
+          "managed_pct": 15.21,
           "slot": "overflow"
         }
       ],
@@ -3752,6 +3756,7 @@
     "benchmark_index": "000300.SH"
   },
   "report_dates": [
+    "2026-12-05",
     "2026-12-04",
     "2026-12-03",
     "2026-12-02",
