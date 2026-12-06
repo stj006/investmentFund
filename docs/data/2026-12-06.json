@@ -1,0 +1,3938 @@
+{
+  "date": "2026-12-06",
+  "data_as_of": "2026-12-04",
+  "generated_at": "2026-12-06T14:02:03",
+  "portfolio": {
+    "total_market_value": 16448.33,
+    "total_cost_value": 18444.41,
+    "total_unrealized_pnl": -1996.08,
+    "total_unrealized_pnl_pct": -10.82,
+    "estimated_daily_pct": -1.26,
+    "vs_benchmark_daily_pct": null,
+    "positions": [
+      {
+        "fund_code": "012737",
+        "fund_name": "广发创新药产业ETF联接A",
+        "channel": "支付宝",
+        "shares": 9530.79,
+        "cost_per_share": 0.5894,
+        "unit_nav": 0.5624,
+        "nav_date": "2026-12-04",
+        "market_value": 5360.12,
+        "cost_value": 5617.45,
+        "unrealized_pnl": -257.33,
+        "unrealized_pnl_pct": -4.58,
+        "daily_growth_pct": -0.97,
+        "weight_pct": 32.59
+      },
+      {
+        "fund_code": "002900",
+        "fund_name": "南方500信息联接A",
+        "channel": "支付宝",
+        "shares": 40.77,
+        "cost_per_share": 2.4393,
+        "unit_nav": 1.6943,
+        "nav_date": "2026-12-04",
+        "market_value": 69.08,
+        "cost_value": 99.45,
+        "unrealized_pnl": -30.37,
+        "unrealized_pnl_pct": -30.54,
+        "daily_growth_pct": -2.91,
+        "weight_pct": 0.42
+      },
+      {
+        "fund_code": "110020",
+        "fund_name": "易方达沪深300ETF联接A",
+        "channel": "支付宝",
+        "shares": 3550.7,
+        "cost_per_share": 1.8947,
+        "unit_nav": 1.6623,
+        "nav_date": "2026-12-04",
+        "market_value": 5902.33,
+        "cost_value": 6727.51,
+        "unrealized_pnl": -825.18,
+        "unrealized_pnl_pct": -12.27,
+        "daily_growth_pct": -1.27,
+        "weight_pct": 35.88
+      },
+      {
+        "fund_code": "004253",
+        "fund_name": "国泰黄金ETF联接C",
+        "channel": "支付宝",
+        "shares": 950.45,
+        "cost_per_share": 3.1564,
+        "unit_nav": 2.752,
+        "nav_date": "2026-12-04",
+        "market_value": 2615.64,
+        "cost_value": 3000.0,
+        "unrealized_pnl": -384.36,
+        "unrealized_pnl_pct": -12.81,
+        "daily_growth_pct": -0.35,
+        "weight_pct": 15.9
+      },
+      {
+        "fund_code": "020290",
+        "fund_name": "国泰中证机器人ETF联接C",
+        "channel": "支付宝",
+        "shares": 2186.91,
+        "cost_per_share": 1.3718,
+        "unit_nav": 1.1437,
+        "nav_date": "2026-12-04",
+        "market_value": 2501.17,
+        "cost_value": 3000.0,
+        "unrealized_pnl": -498.83,
+        "unrealized_pnl_pct": -16.63,
+        "daily_growth_pct": -2.79,
+        "weight_pct": 15.21
+      }
+    ]
+  },
+  "benchmark": null,
+  "watchlist": [
+    {
+      "fund_code": "270042",
+      "fund_name": "广发纳斯达克100ETF联接人民币(QDII)A",
+      "theme": "纳斯达克",
+      "risk_tag": "high",
+      "notes": "仅定投-旁路不计60/40",
+      "unit_nav": 7.533,
+      "nav_date": "2026-12-03",
+      "daily_growth_pct": 0.86
+    },
+    {
+      "fund_code": "022430",
+      "fund_name": "华夏中证A500ETF联接A",
+      "theme": "中证A500",
+      "risk_tag": "medium",
+      "notes": "真宽基-均衡成长",
+      "unit_nav": 1.0469,
+      "nav_date": "2026-12-04",
+      "daily_growth_pct": -1.72
+    },
+    {
+      "fund_code": "012734",
+      "fund_name": "易方达中证人工智能主题ETF联接A",
+      "theme": "人工智能",
+      "risk_tag": "high",
+      "notes": "轮动候选-非当前次席",
+      "unit_nav": 1.6144,
+      "nav_date": "2026-12-04",
+      "daily_growth_pct": -2.83
+    },
+    {
+      "fund_code": "008326",
+      "fund_name": "东财通信A",
+      "theme": "通信",
+      "risk_tag": "medium",
+      "notes": "AI推荐-2026-05-21",
+      "unit_nav": 2.7684,
+      "nav_date": "2026-12-04",
+      "daily_growth_pct": -6.51
+    },
+    {
+      "fund_code": "016370",
+      "fund_name": "信澳业绩驱动混合A",
+      "theme": "均衡混合",
+      "risk_tag": "medium",
+      "notes": "AI推荐-2026-05-21",
+      "unit_nav": 1.6642,
+      "nav_date": "2026-12-04",
+      "daily_growth_pct": -7.2
+    },
+    {
+      "fund_code": "012043",
+      "fund_name": "鹏华酒指数C",
+      "theme": "消费",
+      "risk_tag": "medium",
+      "notes": "",
+      "unit_nav": 0.4737,
+      "nav_date": "2026-12-04",
+      "daily_growth_pct": 2.24
+    }
+  ],
+  "advice": {
+    "market_summary": "AI 建议生成失败，已降级为仅规则扫描。原因：RuntimeError: LLM 请求失败（已重试 3 次）: Error code: 402 - Insufficient Balance (request_id: b25944b4-f602-4083-bf94-ee03a317215b)",
+    "overall_risk_level": "medium",
+    "actions": [],
+    "switch_candidates": [],
+    "rule_signals": [
+      {
+        "rule_id": "SATELLITE_CAP",
+        "severity": "warning",
+        "fund_code": null,
+        "message": "行业卫星占管理仓 63.7% 超过目标 40%，建议减卫星，利润转入 110020/022430 真宽基",
+        "suggested_action": "reduce"
+      },
+      {
+        "rule_id": "SATELLITE_PRIMARY_CAP",
+        "severity": "warning",
+        "fund_code": "012737",
+        "message": "主卫星 012737 占管理仓 32.6% 高于目标 25%，建议减至约 25%（腾给次席或回宽基）",
+        "suggested_action": "reduce"
+      },
+      {
+        "rule_id": "DIP_BUY_SATELLITE",
+        "severity": "info",
+        "fund_code": "012737",
+        "message": "主卫星 012737 已占管理仓 32.6% 接近/达到上限 25%，禁止下跌补仓；应减仓或持有",
+        "suggested_action": "hold"
+      }
+    ],
+    "news_digest": [
+      {
+        "keyword": "消费",
+        "title": "深市消费龙头业绩向好 真金白银回报投资者",
+        "published_at": "2026-12-06 19:53:00",
+        "source": "证券日报",
+        "url": "http://finance.eastmoney.com/a/202612063948572719.html",
+        "content_preview": "本报记者郭之宸 近期，深圳证券交易所市场（以下简称“深市”）家电、食品饮料等领域龙头业务发展向好，多措并举积极回报投资者。 家电龙头盈利质量持续改善 美的集团股份有限公司（以下简称“美的集团”）、珠海格力电器股份有限公司（以下简称“格力电…",
+        "summary": "本报记者郭之宸 近期，深圳证券交易所市场（以下简称“深市”）家电、食品饮料等领域龙头业务发展向好，多措并举积极回报投资者。 家电龙头盈利质量持续改善 美的集团股份有限公司（以下简称“美的集团”）、珠海格力电器股份有限公司（以下简称“格力电…",
+        "summary_source": "preview"
+      },
+      {
+        "keyword": "半导体",
+        "title": "端侧AI加快发展 科创板半导体企业打开第二增长曲线",
+        "published_at": "2026-12-06 19:27:54",
+        "source": "上海证券报·中国证券网",
+        "url": "http://finance.eastmoney.com/a/202612063948566449.html",
+        "content_preview": "从科创板半导体企业2026年三季报及管理层近期表态看，芯片设计公司的技术优势正在终端市场兑现为收入，端侧需求同时向上游制造、存储、封测环节传导，也为科创板半导体企业带来未来发展的新机遇。",
+        "summary": "从科创板半导体企业2026年三季报及管理层近期表态看，芯片设计公司的技术优势正在终端市场兑现为收入，端侧需求同时向上游制造、存储、封测环节传导，也为科创板半导体企业带来未来发展的新机遇。",
+        "summary_source": "preview"
+      },
+      {
+        "keyword": "创新药",
+        "title": "迈威生物：靶向Nectin-4 ADC创新药两项III期临床试验获新进展",
+        "published_at": "2026-12-06 19:00:50",
+        "source": "上海证券报·中国证券网",
+        "url": "http://finance.eastmoney.com/a/202612063948558886.html",
+        "content_preview": "上证报中国证券网讯（记者王墨璞嘉）12月6日晚间，迈威生物公告称，公司靶向Nectin-4 ADC创新药9MW2821（Bulumtatug Fuvedotin，简称“BFv”）治疗尿路上皮癌（UC）和宫颈癌（CC）的两项III期临床试验…",
+        "summary": "上证报中国证券网讯（记者王墨璞嘉）12月6日晚间，迈威生物公告称，公司靶向Nectin-4 ADC创新药9MW2821（Bulumtatug Fuvedotin，简称“BFv”）治疗尿路上皮癌（UC）和宫颈癌（CC）的两项III期临床试验…",
+        "summary_source": "preview"
+      },
+      {
+        "keyword": "人工智能",
+        "title": "美人工智能企业说将加快向后量子密码迁移",
+        "published_at": "2026-12-06 18:56:12",
+        "source": "新华社",
+        "url": "http://finance.eastmoney.com/a/202612063948555070.html",
+        "content_preview": "美国人工智能（AI）企业Anthropic公司和开放人工智能研究中心（OpenAI）5日发表联合声明说，两家公司的研究人员近期在测试尚未发布的AI模型时，分别发现互联网部分加密技术存在弱点。他们正加快推进自身系统向后量子密码技术迁移，计划…",
+        "summary": "美国人工智能（AI）企业Anthropic公司和开放人工智能研究中心（OpenAI）5日发表联合声明说，两家公司的研究人员近期在测试尚未发布的AI模型时，分别发现互联网部分加密技术存在弱点。他们正加快推进自身系统向后量子密码技术迁移，计划…",
+        "summary_source": "preview"
+      },
+      {
+        "keyword": "创新药",
+        "title": "一边转让商业资产、一边加码创新药，ST人福的归核“加减法”",
+        "published_at": "2026-12-06 18:19:09",
+        "source": "北京商报",
+        "url": "http://finance.eastmoney.com/a/202612063948547331.html",
+        "content_preview": "今年2月，ST人福宣布定增事项，拟向公司控股股东招商生科发行股票，募集资金净额拟用于创新药研发项目——子公司宜昌人福项目、创新药研发项目——总部研究院项目、两性健康及复杂制剂制造基地建设项目、数智化建设项目以及补充流动资金。",
+        "summary": "今年2月，ST人福宣布定增事项，拟向公司控股股东招商生科发行股票，募集资金净额拟用于创新药研发项目——子公司宜昌人福项目、创新药研发项目——总部研究院项目、两性健康及复杂制剂制造基地建设项目、数智化建设项目以及补充流动资金。",
+        "summary_source": "preview"
+      },
+      {
+        "keyword": "创新药",
+        "title": "众生药业创新药物昂拉地韦片III期临床试验首例入组",
+        "published_at": "2026-12-06 17:52:00",
+        "source": "财中社",
+        "url": "http://finance.eastmoney.com/a/202612063948551043.html",
+        "content_preview": "12月6日，众生药业（002317）发布公告，控股子公司广东众生睿创生物科技有限公司自主研发的一类创新药物昂拉地韦片新增适应症“治疗高并发症风险甲型流感”的III期临床试验完成首例参与者入组和给药。",
+        "summary": "12月6日，众生药业（002317）发布公告，控股子公司广东众生睿创生物科技有限公司自主研发的一类创新药物昂拉地韦片新增适应症“治疗高并发症风险甲型流感”的III期临床试验完成首例参与者入组和给药。",
+        "summary_source": "preview"
+      },
+      {
+        "keyword": "人工智能",
+        "title": "上海市经信委调研张江人工智能小镇",
+        "published_at": "2026-12-06 13:45:00",
+        "source": "21世纪经济报道",
+        "url": "http://finance.eastmoney.com/a/202612063948518515.html",
+        "content_preview": "下一步，上海市经济信息化委将持续推动模型、算力、语料向相关行业企业开放共享，推动更多人工智能技术场景应用，打造人工智能产业生态高地。",
+        "summary": "下一步，上海市经济信息化委将持续推动模型、算力、语料向相关行业企业开放共享，推动更多人工智能技术场景应用，打造人工智能产业生态高地。",
+        "summary_source": "preview"
+      },
+      {
+        "keyword": "消费",
+        "title": "知名女星开店，消费者挤满货架过道",
+        "published_at": "2026-12-06 09:06:35",
+        "source": "中国商报",
+        "url": "http://finance.eastmoney.com/a/202612063948485885.html",
+        "content_preview": "有业内人士认为，如今的市场已经不再默认“明星+门店”就等于流量生意，褪掉明星光环后，怎样保证消费者长期稳定地进行复购，还需要交给商品本身。",
+        "summary": "有业内人士认为，如今的市场已经不再默认“明星+门店”就等于流量生意，褪掉明星光环后，怎样保证消费者长期稳定地进行复购，还需要交给商品本身。",
+        "summary_source": "preview"
+      },
+      {
+        "keyword": "人工智能",
+        "title": "南京塑造人工智能新优势",
+        "published_at": "2026-12-06 08:11:00",
+        "source": "经济日报",
+        "url": "http://finance.eastmoney.com/a/202612063948485620.html",
+        "content_preview": "作为江苏省唯一的国家人工智能创新应用先导区，南京市今年以来推进人工智能与产业强市深度融合发展，加快平台生态建设、提升产业集群能级，助力人工智能发展从要素驱动向智能驱动全面跃升。",
+        "summary": "作为江苏省唯一的国家人工智能创新应用先导区，南京市今年以来推进人工智能与产业强市深度融合发展，加快平台生态建设、提升产业集群能级，助力人工智能发展从要素驱动向智能驱动全面跃升。",
+        "summary_source": "preview"
+      },
+      {
+        "keyword": "消费",
+        "title": "非遗体验满溢消费活力",
+        "published_at": "2026-12-06 05:44:29",
+        "source": "经济日报",
+        "url": "http://finance.eastmoney.com/a/202612063948472747.html",
+        "content_preview": "消费场景的搭建也在加速。",
+        "summary": "消费场景的搭建也在加速。",
+        "summary_source": "preview"
+      },
+      {
+        "keyword": "半导体",
+        "title": "这家半导体公司IPO，终止",
+        "published_at": "2026-12-04 20:46:45",
+        "source": "中国证券报",
+        "url": "http://finance.eastmoney.com/a/202612043947983049.html",
+        "content_preview": "12月4日，上交所网站显示，上海超硅半导体股份有限公司（简称“上海超硅”）IPO的状态从中止变更为终止。",
+        "summary": "12月4日，上交所网站显示，上海超硅半导体股份有限公司（简称“上海超硅”）IPO的状态从中止变更为终止。",
+        "summary_source": "preview"
+      },
+      {
+        "keyword": "半导体",
+        "title": "美股半导体板块持续攀升 费城半导体指数涨3%",
+        "published_at": "2026-12-03 23:52:51",
+        "source": "财联社",
+        "url": "http://finance.eastmoney.com/a/202612033946939022.html",
+        "content_preview": "费城半导体指数涨3%，报9916.56点。英伟达股价下跌2%，台积电股价上涨1.68%，博通股价下跌0.26%，美光科技股价上涨4.58%，超威半导体股价上涨4.78%，英特尔股价上涨3%。",
+        "summary": "费城半导体指数涨3%，报9916.56点。英伟达股价下跌2%，台积电股价上涨1.68%，博通股价下跌0.26%，美光科技股价上涨4.58%，超威半导体股价上涨4.78%，英特尔股价上涨3%。",
+        "summary_source": "preview"
+      }
+    ],
+    "news_error": null,
+    "trend_observation": {
+      "lookback_days": 90,
+      "big_move_pct": 12.0,
+      "small_correction_pct": 6.0,
+      "philosophy": "核心-卫星 + 止盈不止损：宽基核心长期持有，卫星浮盈达标分批止盈并转回核心；\n阶段大涨小回以持有为主，大跌小弹不急于追；下跌时优先智能定投摊薄，不因波动 panic 割肉。",
+      "ai_guidance": {
+        "prefer_hold_on_uptrend_intact": true,
+        "avoid_chase_on_downtrend_intact": true,
+        "do_not_day_trade": true,
+        "note": "场外基金净值 T+1，以下仅为阶段趋势参考，非个股 K 线交易信号"
+      },
+      "holdings": [
+        {
+          "name": "广发创新药产业ETF联接A",
+          "code": "012737",
+          "trend": "neutral",
+          "trend_label": "震荡/方向不明",
+          "hint": "阶段涨跌不大，以规则与止损为主，不宜频繁换基。",
+          "lookback_days": 90,
+          "data_points": 59,
+          "period_return_pct": -6.06,
+          "drawdown_from_peak_pct": -9.3,
+          "bounce_from_trough_pct": 4.36
+        },
+        {
+          "name": "南方500信息联接A",
+          "code": "002900",
+          "trend": "downtrend_bounce",
+          "trend_label": "下降趋势中反弹加大",
+          "hint": "近90日仍跌17.6%，但自低点已反弹18.6%，或有修复，需结合规则止损与新闻，勿情绪化追反弹。",
+          "lookback_days": 90,
+          "data_points": 59,
+          "period_return_pct": -17.58,
+          "drawdown_from_peak_pct": -21.18,
+          "bounce_from_trough_pct": 18.56
+        },
+        {
+          "name": "易方达沪深300ETF联接A",
+          "code": "110020",
+          "trend": "neutral",
+          "trend_label": "震荡/方向不明",
+          "hint": "阶段涨跌不大，以规则与止损为主，不宜频繁换基。",
+          "lookback_days": 90,
+          "data_points": 59,
+          "period_return_pct": -11.32,
+          "drawdown_from_peak_pct": -11.32,
+          "bounce_from_trough_pct": 2.67
+        },
+        {
+          "name": "国泰黄金ETF联接C",
+          "code": "004253",
+          "trend": "downtrend_intact",
+          "trend_label": "下降趋势未转强（大跌后小弹）",
+          "hint": "近90日跌约17.7%，自低点仅反弹3.3%（小弹），趋势心法：下降未转强，不宜急于抄底或换入同主题，优先风控。",
+          "lookback_days": 90,
+          "data_points": 59,
+          "period_return_pct": -17.72,
+          "drawdown_from_peak_pct": -18.01,
+          "bounce_from_trough_pct": 3.35
+        },
+        {
+          "name": "国泰中证机器人ETF联接C",
+          "code": "020290",
+          "trend": "neutral",
+          "trend_label": "震荡/方向不明",
+          "hint": "阶段涨跌不大，以规则与止损为主，不宜频繁换基。",
+          "lookback_days": 90,
+          "data_points": 59,
+          "period_return_pct": -11.57,
+          "drawdown_from_peak_pct": -11.57,
+          "bounce_from_trough_pct": 9.89
+        }
+      ],
+      "benchmark": null
+    },
+    "skipped": true,
+    "skip_reason": "LLM 失败已降级: LLM 请求失败（已重试 3 次）: Error code: 402 - Insufficient Balance (request_id: b25944b4-f602-4083-bf94-ee03a317215b)",
+    "model": "deepseek-v4-flash"
+  },
+  "market_flow": {
+    "trade_date": "2026-12-04",
+    "overall_direction": "neutral",
+    "overall_label": "主力方向中性",
+    "northbound": {
+      "trade_date": "2026-12-04",
+      "sh_net_yi": null,
+      "sz_net_yi": null,
+      "total_net_yi": null,
+      "direction": "unavailable",
+      "disclosed": false,
+      "note": "北向资金每日「成交净买额」自 2024-08-19 起交易所已暂停披露，第三方接口（含 AkShare/东方财富）返回 0 或空值属正常，不代表当日无交易。可参考下方 A 股行业/概念主力资金与南向资金。"
+    },
+    "southbound": {
+      "trade_date": "2026-12-04",
+      "sh_net_yi": 37.11,
+      "sz_net_yi": 0.7,
+      "total_net_yi": 37.81
+    },
+    "top_inflows": [],
+    "top_outflows": [],
+    "theme_relevant": [],
+    "data_source": "stock_hsgt_fund_flow_summary_em",
+    "error": "行业资金流: stock_fund_flow_industry 已在 1.20.45 更名为 stock_fund_flow_industry_ths，请改用 ak.stock_fund_flow_industry_ths；参数与返回的列也可能有调整，用 ak.interface_info(\"stock_fund_flow_industry_ths\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename; 概念资金流: stock_fund_flow_concept 已在 1.20.45 更名为 stock_fund_flow_concept_ths，请改用 ak.stock_fund_flow_concept_ths；参数与返回的列也可能有调整，用 ak.interface_info(\"stock_fund_flow_concept_ths\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename"
+  },
+  "market_outlook": {
+    "horizon": "1-2周",
+    "overall_bias": "neutral",
+    "capital_flow_view": "今日未能获取完整资金流数据。",
+    "policy_event_view": "深市消费龙头业绩向好 真金白银回报投资者；端侧AI加快发展 科创板半导体企业打开第二增长曲线；迈威生物：靶向Nectin-4 ADC创新药两项III期临床试验获新进展",
+    "theme_outlook": [],
+    "key_risks": [
+      "数据不完整时方向判断可靠性下降"
+    ],
+    "confidence": 0.35,
+    "disclaimer": "以上仅为信息整理与方向研判，不构成投资建议。",
+    "skipped": true,
+    "skip_reason": "LLM 方向分析失败: LLM 请求失败（已重试 3 次）: Error code: 402 - Insufficient Balance (request_id: 3c06bcd1-dde7-4e51-88fa-544af53dd8ea)",
+    "model": null
+  },
+  "flow_trends": {
+    "lookback_days": 30,
+    "snapshot_days": 1,
+    "daily_series": [
+      {
+        "date": "2026-12-04",
+        "overall_direction": "neutral",
+        "overall_label": "主力方向中性",
+        "northbound_net_yi": null,
+        "top_sector": null,
+        "top_sector_net_yi": null
+      }
+    ],
+    "northbound_series": [],
+    "northbound_disclosed": false,
+    "northbound_hist_end": "2024-08-16",
+    "northbound_note": "北向资金每日「成交净买额」自 2024-08-19 起交易所已暂停披露，第三方接口（含 AkShare/东方财富）返回 0 或空值属正常，不代表当日无交易。可参考下方 A 股行业/概念主力资金与南向资金。",
+    "northbound_sum_5d_yi": null,
+    "northbound_sum_10d_yi": null,
+    "direction_avg_5d": 0.0,
+    "direction_avg_10d": 0.0,
+    "hot_sectors": [],
+    "sentiment_score": 50.0,
+    "sentiment_label": "中性"
+  },
+  "recommendation_board": {
+    "sentiment_score": 50.0,
+    "sentiment_label": "中性",
+    "sentiment_summary": "今日主力主力方向中性；情绪指数 50.0（中性）。北向日度净买额已暂停披露，请看行业/概念主力流向。阶段吸金板块：—。",
+    "fund_picks": [],
+    "stock_picks": [],
+    "weekly_recommend_date": null,
+    "data_sources": [
+      "stock_hsgt_fund_flow_summary_em",
+      "capital_flow_history"
+    ]
+  },
+  "charts": {
+    "lookback_days": 90,
+    "fund_return_indexed": {
+      "012737": [
+        {
+          "date": "2026-09-07",
+          "value": 100.0
+        },
+        {
+          "date": "2026-09-08",
+          "value": 100.89
+        },
+        {
+          "date": "2026-09-09",
+          "value": 99.45
+        },
+        {
+          "date": "2026-09-10",
+          "value": 97.9
+        },
+        {
+          "date": "2026-09-11",
+          "value": 96.01
+        },
+        {
+          "date": "2026-09-14",
+          "value": 98.88
+        },
+        {
+          "date": "2026-09-15",
+          "value": 97.95
+        },
+        {
+          "date": "2026-09-16",
+          "value": 98.38
+        },
+        {
+          "date": "2026-09-17",
+          "value": 98.86
+        },
+        {
+          "date": "2026-09-18",
+          "value": 99.43
+        },
+        {
+          "date": "2026-09-21",
+          "value": 103.29
+        },
+        {
+          "date": "2026-09-22",
+          "value": 102.99
+        },
+        {
+          "date": "2026-09-23",
+          "value": 103.41
+        },
+        {
+          "date": "2026-09-24",
+          "value": 100.02
+        },
+        {
+          "date": "2026-09-28",
+          "value": 99.98
+        },
+        {
+          "date": "2026-09-29",
+          "value": 100.23
+        },
+        {
+          "date": "2026-09-30",
+          "value": 103.57
+        },
+        {
+          "date": "2026-10-08",
+          "value": 100.03
+        },
+        {
+          "date": "2026-10-09",
+          "value": 100.42
+        },
+        {
+          "date": "2026-10-12",
+          "value": 98.88
+        },
+        {
+          "date": "2026-10-13",
+          "value": 97.71
+        },
+        {
+          "date": "2026-10-14",
+          "value": 96.61
+        },
+        {
+          "date": "2026-10-15",
+          "value": 96.44
+        },
+        {
+          "date": "2026-10-16",
+          "value": 95.09
+        },
+        {
+          "date": "2026-10-19",
+          "value": 95.99
+        },
+        {
+          "date": "2026-10-20",
+          "value": 97.19
+        },
+        {
+          "date": "2026-10-21",
+          "value": 97.24
+        },
+        {
+          "date": "2026-10-22",
+          "value": 94.4
+        },
+        {
+          "date": "2026-10-23",
+          "value": 96.71
+        },
+        {
+          "date": "2026-10-26",
+          "value": 96.98
+        },
+        {
+          "date": "2026-10-27",
+          "value": 93.27
+        },
+        {
+          "date": "2026-10-28",
+          "value": 94.42
+        },
+        {
+          "date": "2026-10-29",
+          "value": 93.87
+        },
+        {
+          "date": "2026-10-30",
+          "value": 93.77
+        },
+        {
+          "date": "2026-11-02",
+          "value": 94.94
+        },
+        {
+          "date": "2026-11-03",
+          "value": 94.25
+        },
+        {
+          "date": "2026-11-04",
+          "value": 98.95
+        },
+        {
+          "date": "2026-11-05",
+          "value": 101.4
+        },
+        {
+          "date": "2026-11-06",
+          "value": 99.62
+        },
+        {
+          "date": "2026-11-09",
+          "value": 98.98
+        },
+        {
+          "date": "2026-11-10",
+          "value": 98.85
+        },
+        {
+          "date": "2026-11-11",
+          "value": 98.01
+        },
+        {
+          "date": "2026-11-12",
+          "value": 97.86
+        },
+        {
+          "date": "2026-11-13",
+          "value": 96.28
+        },
+        {
+          "date": "2026-11-16",
+          "value": 94.87
+        },
+        {
+          "date": "2026-11-17",
+          "value": 94.05
+        },
+        {
+          "date": "2026-11-18",
+          "value": 93.0
+        },
+        {
+          "date": "2026-11-19",
+          "value": 92.68
+        },
+        {
+          "date": "2026-11-20",
+          "value": 90.01
+        },
+        {
+          "date": "2026-11-23",
+          "value": 92.62
+        },
+        {
+          "date": "2026-11-24",
+          "value": 91.38
+        },
+        {
+          "date": "2026-11-25",
+          "value": 90.75
+        },
+        {
+          "date": "2026-11-26",
+          "value": 90.25
+        },
+        {
+          "date": "2026-11-27",
+          "value": 94.86
+        },
+        {
+          "date": "2026-11-30",
+          "value": 96.04
+        },
+        {
+          "date": "2026-12-01",
+          "value": 94.79
+        },
+        {
+          "date": "2026-12-02",
+          "value": 94.42
+        },
+        {
+          "date": "2026-12-03",
+          "value": 94.86
+        },
+        {
+          "date": "2026-12-04",
+          "value": 93.94
+        }
+      ],
+      "020290": [
+        {
+          "date": "2026-09-07",
+          "value": 100.0
+        },
+        {
+          "date": "2026-09-08",
+          "value": 99.3
+        },
+        {
+          "date": "2026-09-09",
+          "value": 98.49
+        },
+        {
+          "date": "2026-09-10",
+          "value": 96.99
+        },
+        {
+          "date": "2026-09-11",
+          "value": 95.55
+        },
+        {
+          "date": "2026-09-14",
+          "value": 95.88
+        },
+        {
+          "date": "2026-09-15",
+          "value": 95.07
+        },
+        {
+          "date": "2026-09-16",
+          "value": 95.58
+        },
+        {
+          "date": "2026-09-17",
+          "value": 96.06
+        },
+        {
+          "date": "2026-09-18",
+          "value": 97.86
+        },
+        {
+          "date": "2026-09-21",
+          "value": 97.91
+        },
+        {
+          "date": "2026-09-22",
+          "value": 97.94
+        },
+        {
+          "date": "2026-09-23",
+          "value": 97.29
+        },
+        {
+          "date": "2026-09-24",
+          "value": 96.33
+        },
+        {
+          "date": "2026-09-28",
+          "value": 94.01
+        },
+        {
+          "date": "2026-09-29",
+          "value": 94.44
+        },
+        {
+          "date": "2026-09-30",
+          "value": 94.04
+        },
+        {
+          "date": "2026-10-08",
+          "value": 90.61
+        },
+        {
+          "date": "2026-10-09",
+          "value": 90.78
+        },
+        {
+          "date": "2026-10-12",
+          "value": 88.72
+        },
+        {
+          "date": "2026-10-13",
+          "value": 88.32
+        },
+        {
+          "date": "2026-10-14",
+          "value": 85.79
+        },
+        {
+          "date": "2026-10-15",
+          "value": 83.34
+        },
+        {
+          "date": "2026-10-16",
+          "value": 83.94
+        },
+        {
+          "date": "2026-10-19",
+          "value": 86.09
+        },
+        {
+          "date": "2026-10-20",
+          "value": 88.63
+        },
+        {
+          "date": "2026-10-21",
+          "value": 88.29
+        },
+        {
+          "date": "2026-10-22",
+          "value": 87.32
+        },
+        {
+          "date": "2026-10-23",
+          "value": 92.67
+        },
+        {
+          "date": "2026-10-26",
+          "value": 92.14
+        },
+        {
+          "date": "2026-10-27",
+          "value": 89.89
+        },
+        {
+          "date": "2026-10-28",
+          "value": 93.34
+        },
+        {
+          "date": "2026-10-29",
+          "value": 90.52
+        },
+        {
+          "date": "2026-10-30",
+          "value": 87.2
+        },
+        {
+          "date": "2026-11-02",
+          "value": 89.21
+        },
+        {
+          "date": "2026-11-03",
+          "value": 87.6
+        },
+        {
+          "date": "2026-11-04",
+          "value": 91.56
+        },
+        {
+          "date": "2026-11-05",
+          "value": 93.31
+        },
+        {
+          "date": "2026-11-06",
+          "value": 90.58
+        },
+        {
+          "date": "2026-11-09",
+          "value": 91.92
+        },
+        {
+          "date": "2026-11-10",
+          "value": 93.54
+        },
+        {
+          "date": "2026-11-11",
+          "value": 94.93
+        },
+        {
+          "date": "2026-11-12",
+          "value": 91.02
+        },
+        {
+          "date": "2026-11-13",
+          "value": 90.0
+        },
+        {
+          "date": "2026-11-16",
+          "value": 87.23
+        },
+        {
+          "date": "2026-11-17",
+          "value": 85.44
+        },
+        {
+          "date": "2026-11-18",
+          "value": 84.55
+        },
+        {
+          "date": "2026-11-19",
+          "value": 84.02
+        },
+        {
+          "date": "2026-11-20",
+          "value": 80.92
+        },
+        {
+          "date": "2026-11-23",
+          "value": 85.8
+        },
+        {
+          "date": "2026-11-24",
+          "value": 86.13
+        },
+        {
+          "date": "2026-11-25",
+          "value": 82.09
+        },
+        {
+          "date": "2026-11-26",
+          "value": 80.48
+        },
+        {
+          "date": "2026-11-27",
+          "value": 87.16
+        },
+        {
+          "date": "2026-11-30",
+          "value": 93.0
+        },
+        {
+          "date": "2026-12-01",
+          "value": 90.75
+        },
+        {
+          "date": "2026-12-02",
+          "value": 91.7
+        },
+        {
+          "date": "2026-12-03",
+          "value": 90.97
+        },
+        {
+          "date": "2026-12-04",
+          "value": 88.43
+        }
+      ],
+      "110020": [
+        {
+          "date": "2026-09-07",
+          "value": 100.0
+        },
+        {
+          "date": "2026-09-08",
+          "value": 99.66
+        },
+        {
+          "date": "2026-09-09",
+          "value": 99.96
+        },
+        {
+          "date": "2026-09-10",
+          "value": 99.51
+        },
+        {
+          "date": "2026-09-11",
+          "value": 98.73
+        },
+        {
+          "date": "2026-09-14",
+          "value": 98.11
+        },
+        {
+          "date": "2026-09-15",
+          "value": 97.5
+        },
+        {
+          "date": "2026-09-16",
+          "value": 98.15
+        },
+        {
+          "date": "2026-09-17",
+          "value": 97.74
+        },
+        {
+          "date": "2026-09-18",
+          "value": 98.74
+        },
+        {
+          "date": "2026-09-21",
+          "value": 99.41
+        },
+        {
+          "date": "2026-09-22",
+          "value": 99.54
+        },
+        {
+          "date": "2026-09-23",
+          "value": 98.98
+        },
+        {
+          "date": "2026-09-24",
+          "value": 97.38
+        },
+        {
+          "date": "2026-09-28",
+          "value": 95.34
+        },
+        {
+          "date": "2026-09-29",
+          "value": 95.44
+        },
+        {
+          "date": "2026-09-30",
+          "value": 95.72
+        },
+        {
+          "date": "2026-10-08",
+          "value": 94.73
+        },
+        {
+          "date": "2026-10-09",
+          "value": 94.88
+        },
+        {
+          "date": "2026-10-12",
+          "value": 94.28
+        },
+        {
+          "date": "2026-10-13",
+          "value": 94.03
+        },
+        {
+          "date": "2026-10-14",
+          "value": 92.82
+        },
+        {
+          "date": "2026-10-15",
+          "value": 91.74
+        },
+        {
+          "date": "2026-10-16",
+          "value": 91.86
+        },
+        {
+          "date": "2026-10-19",
+          "value": 91.97
+        },
+        {
+          "date": "2026-10-20",
+          "value": 91.48
+        },
+        {
+          "date": "2026-10-21",
+          "value": 90.69
+        },
+        {
+          "date": "2026-10-22",
+          "value": 89.12
+        },
+        {
+          "date": "2026-10-23",
+          "value": 90.62
+        },
+        {
+          "date": "2026-10-26",
+          "value": 90.6
+        },
+        {
+          "date": "2026-10-27",
+          "value": 89.51
+        },
+        {
+          "date": "2026-10-28",
+          "value": 90.21
+        },
+        {
+          "date": "2026-10-29",
+          "value": 89.33
+        },
+        {
+          "date": "2026-10-30",
+          "value": 88.16
+        },
+        {
+          "date": "2026-11-02",
+          "value": 88.82
+        },
+        {
+          "date": "2026-11-03",
+          "value": 88.65
+        },
+        {
+          "date": "2026-11-04",
+          "value": 90.6
+        },
+        {
+          "date": "2026-11-05",
+          "value": 90.85
+        },
+        {
+          "date": "2026-11-06",
+          "value": 89.65
+        },
+        {
+          "date": "2026-11-09",
+          "value": 89.69
+        },
+        {
+          "date": "2026-11-10",
+          "value": 89.75
+        },
+        {
+          "date": "2026-11-11",
+          "value": 90.1
+        },
+        {
+          "date": "2026-11-12",
+          "value": 89.43
+        },
+        {
+          "date": "2026-11-13",
+          "value": 88.84
+        },
+        {
+          "date": "2026-11-16",
+          "value": 88.09
+        },
+        {
+          "date": "2026-11-17",
+          "value": 88.01
+        },
+        {
+          "date": "2026-11-18",
+          "value": 88.16
+        },
+        {
+          "date": "2026-11-19",
+          "value": 88.18
+        },
+        {
+          "date": "2026-11-20",
+          "value": 87.53
+        },
+        {
+          "date": "2026-11-23",
+          "value": 87.65
+        },
+        {
+          "date": "2026-11-24",
+          "value": 87.76
+        },
+        {
+          "date": "2026-11-25",
+          "value": 86.38
+        },
+        {
+          "date": "2026-11-26",
+          "value": 86.42
+        },
+        {
+          "date": "2026-11-27",
+          "value": 89.89
+        },
+        {
+          "date": "2026-11-30",
+          "value": 90.95
+        },
+        {
+          "date": "2026-12-01",
+          "value": 90.29
+        },
+        {
+          "date": "2026-12-02",
+          "value": 90.16
+        },
+        {
+          "date": "2026-12-03",
+          "value": 89.82
+        },
+        {
+          "date": "2026-12-04",
+          "value": 88.68
+        }
+      ],
+      "002900": [
+        {
+          "date": "2026-09-07",
+          "value": 100.0
+        },
+        {
+          "date": "2026-09-08",
+          "value": 99.29
+        },
+        {
+          "date": "2026-09-09",
+          "value": 98.7
+        },
+        {
+          "date": "2026-09-10",
+          "value": 98.55
+        },
+        {
+          "date": "2026-09-11",
+          "value": 97.18
+        },
+        {
+          "date": "2026-09-14",
+          "value": 96.81
+        },
+        {
+          "date": "2026-09-15",
+          "value": 97.68
+        },
+        {
+          "date": "2026-09-16",
+          "value": 100.81
+        },
+        {
+          "date": "2026-09-17",
+          "value": 100.63
+        },
+        {
+          "date": "2026-09-18",
+          "value": 104.08
+        },
+        {
+          "date": "2026-09-21",
+          "value": 104.57
+        },
+        {
+          "date": "2026-09-22",
+          "value": 104.51
+        },
+        {
+          "date": "2026-09-23",
+          "value": 104.3
+        },
+        {
+          "date": "2026-09-24",
+          "value": 101.72
+        },
+        {
+          "date": "2026-09-28",
+          "value": 97.66
+        },
+        {
+          "date": "2026-09-29",
+          "value": 98.45
+        },
+        {
+          "date": "2026-09-30",
+          "value": 96.62
+        },
+        {
+          "date": "2026-10-08",
+          "value": 92.35
+        },
+        {
+          "date": "2026-10-09",
+          "value": 91.48
+        },
+        {
+          "date": "2026-10-12",
+          "value": 88.74
+        },
+        {
+          "date": "2026-10-13",
+          "value": 89.2
+        },
+        {
+          "date": "2026-10-14",
+          "value": 87.63
+        },
+        {
+          "date": "2026-10-15",
+          "value": 85.01
+        },
+        {
+          "date": "2026-10-16",
+          "value": 84.28
+        },
+        {
+          "date": "2026-10-19",
+          "value": 83.41
+        },
+        {
+          "date": "2026-10-20",
+          "value": 84.9
+        },
+        {
+          "date": "2026-10-21",
+          "value": 85.52
+        },
+        {
+          "date": "2026-10-22",
+          "value": 82.75
+        },
+        {
+          "date": "2026-10-23",
+          "value": 85.13
+        },
+        {
+          "date": "2026-10-26",
+          "value": 82.13
+        },
+        {
+          "date": "2026-10-27",
+          "value": 78.55
+        },
+        {
+          "date": "2026-10-28",
+          "value": 81.34
+        },
+        {
+          "date": "2026-10-29",
+          "value": 77.41
+        },
+        {
+          "date": "2026-10-30",
+          "value": 73.6
+        },
+        {
+          "date": "2026-11-02",
+          "value": 76.07
+        },
+        {
+          "date": "2026-11-03",
+          "value": 72.7
+        },
+        {
+          "date": "2026-11-04",
+          "value": 79.39
+        },
+        {
+          "date": "2026-11-05",
+          "value": 80.8
+        },
+        {
+          "date": "2026-11-06",
+          "value": 78.07
+        },
+        {
+          "date": "2026-11-09",
+          "value": 78.54
+        },
+        {
+          "date": "2026-11-10",
+          "value": 80.31
+        },
+        {
+          "date": "2026-11-11",
+          "value": 82.48
+        },
+        {
+          "date": "2026-11-12",
+          "value": 81.34
+        },
+        {
+          "date": "2026-11-13",
+          "value": 78.99
+        },
+        {
+          "date": "2026-11-16",
+          "value": 74.86
+        },
+        {
+          "date": "2026-11-17",
+          "value": 75.08
+        },
+        {
+          "date": "2026-11-18",
+          "value": 76.15
+        },
+        {
+          "date": "2026-11-19",
+          "value": 76.04
+        },
+        {
+          "date": "2026-11-20",
+          "value": 72.12
+        },
+        {
+          "date": "2026-11-23",
+          "value": 73.76
+        },
+        {
+          "date": "2026-11-24",
+          "value": 74.61
+        },
+        {
+          "date": "2026-11-25",
+          "value": 69.88
+        },
+        {
+          "date": "2026-11-26",
+          "value": 69.52
+        },
+        {
+          "date": "2026-11-27",
+          "value": 78.7
+        },
+        {
+          "date": "2026-11-30",
+          "value": 84.87
+        },
+        {
+          "date": "2026-12-01",
+          "value": 82.69
+        },
+        {
+          "date": "2026-12-02",
+          "value": 85.1
+        },
+        {
+          "date": "2026-12-03",
+          "value": 84.88
+        },
+        {
+          "date": "2026-12-04",
+          "value": 82.42
+        }
+      ],
+      "004253": [
+        {
+          "date": "2026-09-07",
+          "value": 100.0
+        },
+        {
+          "date": "2026-09-08",
+          "value": 100.21
+        },
+        {
+          "date": "2026-09-09",
+          "value": 100.19
+        },
+        {
+          "date": "2026-09-10",
+          "value": 100.35
+        },
+        {
+          "date": "2026-09-11",
+          "value": 98.92
+        },
+        {
+          "date": "2026-09-14",
+          "value": 98.25
+        },
+        {
+          "date": "2026-09-15",
+          "value": 97.72
+        },
+        {
+          "date": "2026-09-16",
+          "value": 98.59
+        },
+        {
+          "date": "2026-09-17",
+          "value": 98.39
+        },
+        {
+          "date": "2026-09-18",
+          "value": 99.67
+        },
+        {
+          "date": "2026-09-21",
+          "value": 98.77
+        },
+        {
+          "date": "2026-09-22",
+          "value": 98.13
+        },
+        {
+          "date": "2026-09-23",
+          "value": 98.33
+        },
+        {
+          "date": "2026-09-24",
+          "value": 97.47
+        },
+        {
+          "date": "2026-09-28",
+          "value": 94.86
+        },
+        {
+          "date": "2026-09-29",
+          "value": 94.44
+        },
+        {
+          "date": "2026-09-30",
+          "value": 95.44
+        },
+        {
+          "date": "2026-10-08",
+          "value": 93.85
+        },
+        {
+          "date": "2026-10-09",
+          "value": 95.11
+        },
+        {
+          "date": "2026-10-12",
+          "value": 94.99
+        },
+        {
+          "date": "2026-10-13",
+          "value": 95.11
+        },
+        {
+          "date": "2026-10-14",
+          "value": 94.11
+        },
+        {
+          "date": "2026-10-15",
+          "value": 93.91
+        },
+        {
+          "date": "2026-10-16",
+          "value": 94.8
+        },
+        {
+          "date": "2026-10-19",
+          "value": 94.74
+        },
+        {
+          "date": "2026-10-20",
+          "value": 93.58
+        },
+        {
+          "date": "2026-10-21",
+          "value": 93.33
+        },
+        {
+          "date": "2026-10-22",
+          "value": 92.59
+        },
+        {
+          "date": "2026-10-23",
+          "value": 90.87
+        },
+        {
+          "date": "2026-10-26",
+          "value": 90.58
+        },
+        {
+          "date": "2026-10-27",
+          "value": 90.47
+        },
+        {
+          "date": "2026-10-28",
+          "value": 91.37
+        },
+        {
+          "date": "2026-10-29",
+          "value": 90.99
+        },
+        {
+          "date": "2026-10-30",
+          "value": 89.9
+        },
+        {
+          "date": "2026-11-02",
+          "value": 87.92
+        },
+        {
+          "date": "2026-11-03",
+          "value": 88.34
+        },
+        {
+          "date": "2026-11-04",
+          "value": 90.75
+        },
+        {
+          "date": "2026-11-05",
+          "value": 92.93
+        },
+        {
+          "date": "2026-11-06",
+          "value": 91.34
+        },
+        {
+          "date": "2026-11-09",
+          "value": 92.62
+        },
+        {
+          "date": "2026-11-10",
+          "value": 92.88
+        },
+        {
+          "date": "2026-11-11",
+          "value": 91.75
+        },
+        {
+          "date": "2026-11-12",
+          "value": 89.52
+        },
+        {
+          "date": "2026-11-13",
+          "value": 88.05
+        },
+        {
+          "date": "2026-11-16",
+          "value": 87.2
+        },
+        {
+          "date": "2026-11-17",
+          "value": 87.49
+        },
+        {
+          "date": "2026-11-18",
+          "value": 85.27
+        },
+        {
+          "date": "2026-11-19",
+          "value": 84.31
+        },
+        {
+          "date": "2026-11-20",
+          "value": 80.37
+        },
+        {
+          "date": "2026-11-23",
+          "value": 82.07
+        },
+        {
+          "date": "2026-11-24",
+          "value": 81.75
+        },
+        {
+          "date": "2026-11-25",
+          "value": 79.61
+        },
+        {
+          "date": "2026-11-26",
+          "value": 80.45
+        },
+        {
+          "date": "2026-11-27",
+          "value": 82.33
+        },
+        {
+          "date": "2026-11-30",
+          "value": 82.47
+        },
+        {
+          "date": "2026-12-01",
+          "value": 81.92
+        },
+        {
+          "date": "2026-12-02",
+          "value": 81.28
+        },
+        {
+          "date": "2026-12-03",
+          "value": 82.56
+        },
+        {
+          "date": "2026-12-04",
+          "value": 82.28
+        }
+      ],
+      "270042": [
+        {
+          "date": "2026-09-07",
+          "value": 100.0
+        },
+        {
+          "date": "2026-09-08",
+          "value": 99.88
+        },
+        {
+          "date": "2026-09-09",
+          "value": 99.54
+        },
+        {
+          "date": "2026-09-10",
+          "value": 98.46
+        },
+        {
+          "date": "2026-09-11",
+          "value": 99.3
+        },
+        {
+          "date": "2026-09-14",
+          "value": 98.41
+        },
+        {
+          "date": "2026-09-15",
+          "value": 97.73
+        },
+        {
+          "date": "2026-09-16",
+          "value": 97.68
+        },
+        {
+          "date": "2026-09-17",
+          "value": 99.3
+        },
+        {
+          "date": "2026-09-18",
+          "value": 99.87
+        },
+        {
+          "date": "2026-09-21",
+          "value": 102.69
+        },
+        {
+          "date": "2026-09-22",
+          "value": 103.49
+        },
+        {
+          "date": "2026-09-23",
+          "value": 102.61
+        },
+        {
+          "date": "2026-09-24",
+          "value": 102.66
+        },
+        {
+          "date": "2026-09-28",
+          "value": 101.83
+        },
+        {
+          "date": "2026-09-29",
+          "value": 102.04
+        },
+        {
+          "date": "2026-09-30",
+          "value": 102.2
+        },
+        {
+          "date": "2026-10-08",
+          "value": 103.25
+        },
+        {
+          "date": "2026-10-09",
+          "value": 103.67
+        },
+        {
+          "date": "2026-10-12",
+          "value": 102.9
+        },
+        {
+          "date": "2026-10-13",
+          "value": 102.55
+        },
+        {
+          "date": "2026-10-14",
+          "value": 100.38
+        },
+        {
+          "date": "2026-10-15",
+          "value": 100.32
+        },
+        {
+          "date": "2026-10-16",
+          "value": 97.76
+        },
+        {
+          "date": "2026-10-19",
+          "value": 98.87
+        },
+        {
+          "date": "2026-10-20",
+          "value": 98.72
+        },
+        {
+          "date": "2026-10-21",
+          "value": 99.81
+        },
+        {
+          "date": "2026-10-22",
+          "value": 96.91
+        },
+        {
+          "date": "2026-10-23",
+          "value": 96.87
+        },
+        {
+          "date": "2026-10-26",
+          "value": 97.9
+        },
+        {
+          "date": "2026-10-27",
+          "value": 99.18
+        },
+        {
+          "date": "2026-10-28",
+          "value": 99.72
+        },
+        {
+          "date": "2026-10-29",
+          "value": 98.3
+        },
+        {
+          "date": "2026-10-30",
+          "value": 94.85
+        },
+        {
+          "date": "2026-11-02",
+          "value": 93.53
+        },
+        {
+          "date": "2026-11-03",
+          "value": 94.17
+        },
+        {
+          "date": "2026-11-04",
+          "value": 95.07
+        },
+        {
+          "date": "2026-11-05",
+          "value": 88.97
+        },
+        {
+          "date": "2026-11-06",
+          "value": 90.17
+        },
+        {
+          "date": "2026-11-09",
+          "value": 93.29
+        },
+        {
+          "date": "2026-11-10",
+          "value": 92.69
+        },
+        {
+          "date": "2026-11-11",
+          "value": 94.88
+        },
+        {
+          "date": "2026-11-12",
+          "value": 94.57
+        },
+        {
+          "date": "2026-11-13",
+          "value": 93.37
+        },
+        {
+          "date": "2026-11-16",
+          "value": 90.83
+        },
+        {
+          "date": "2026-11-17",
+          "value": 90.16
+        },
+        {
+          "date": "2026-11-18",
+          "value": 90.52
+        },
+        {
+          "date": "2026-11-19",
+          "value": 88.55
+        },
+        {
+          "date": "2026-11-20",
+          "value": 83.64
+        },
+        {
+          "date": "2026-11-23",
+          "value": 89.29
+        },
+        {
+          "date": "2026-11-24",
+          "value": 87.49
+        },
+        {
+          "date": "2026-11-25",
+          "value": 86.92
+        },
+        {
+          "date": "2026-11-26",
+          "value": 86.94
+        },
+        {
+          "date": "2026-11-27",
+          "value": 89.18
+        },
+        {
+          "date": "2026-11-30",
+          "value": 90.31
+        },
+        {
+          "date": "2026-12-01",
+          "value": 91.85
+        },
+        {
+          "date": "2026-12-02",
+          "value": 91.36
+        },
+        {
+          "date": "2026-12-03",
+          "value": 92.15
+        }
+      ],
+      "022430": [
+        {
+          "date": "2026-09-07",
+          "value": 100.0
+        },
+        {
+          "date": "2026-09-08",
+          "value": 99.74
+        },
+        {
+          "date": "2026-09-09",
+          "value": 99.98
+        },
+        {
+          "date": "2026-09-10",
+          "value": 99.38
+        },
+        {
+          "date": "2026-09-11",
+          "value": 98.4
+        },
+        {
+          "date": "2026-09-14",
+          "value": 97.87
+        },
+        {
+          "date": "2026-09-15",
+          "value": 97.37
+        },
+        {
+          "date": "2026-09-16",
+          "value": 98.28
+        },
+        {
+          "date": "2026-09-17",
+          "value": 97.92
+        },
+        {
+          "date": "2026-09-18",
+          "value": 99.12
+        },
+        {
+          "date": "2026-09-21",
+          "value": 99.81
+        },
+        {
+          "date": "2026-09-22",
+          "value": 99.89
+        },
+        {
+          "date": "2026-09-23",
+          "value": 99.32
+        },
+        {
+          "date": "2026-09-24",
+          "value": 97.49
+        },
+        {
+          "date": "2026-09-28",
+          "value": 95.16
+        },
+        {
+          "date": "2026-09-29",
+          "value": 95.37
+        },
+        {
+          "date": "2026-09-30",
+          "value": 95.55
+        },
+        {
+          "date": "2026-10-08",
+          "value": 94.17
+        },
+        {
+          "date": "2026-10-09",
+          "value": 94.34
+        },
+        {
+          "date": "2026-10-12",
+          "value": 93.25
+        },
+        {
+          "date": "2026-10-13",
+          "value": 93.05
+        },
+        {
+          "date": "2026-10-14",
+          "value": 91.69
+        },
+        {
+          "date": "2026-10-15",
+          "value": 90.25
+        },
+        {
+          "date": "2026-10-16",
+          "value": 90.37
+        },
+        {
+          "date": "2026-10-19",
+          "value": 90.49
+        },
+        {
+          "date": "2026-10-20",
+          "value": 90.27
+        },
+        {
+          "date": "2026-10-21",
+          "value": 89.6
+        },
+        {
+          "date": "2026-10-22",
+          "value": 87.84
+        },
+        {
+          "date": "2026-10-23",
+          "value": 89.61
+        },
+        {
+          "date": "2026-10-26",
+          "value": 89.22
+        },
+        {
+          "date": "2026-10-27",
+          "value": 87.79
+        },
+        {
+          "date": "2026-10-28",
+          "value": 88.77
+        },
+        {
+          "date": "2026-10-29",
+          "value": 87.49
+        },
+        {
+          "date": "2026-10-30",
+          "value": 85.94
+        },
+        {
+          "date": "2026-11-02",
+          "value": 86.81
+        },
+        {
+          "date": "2026-11-03",
+          "value": 86.4
+        },
+        {
+          "date": "2026-11-04",
+          "value": 88.9
+        },
+        {
+          "date": "2026-11-05",
+          "value": 89.5
+        },
+        {
+          "date": "2026-11-06",
+          "value": 88.0
+        },
+        {
+          "date": "2026-11-09",
+          "value": 87.94
+        },
+        {
+          "date": "2026-11-10",
+          "value": 88.14
+        },
+        {
+          "date": "2026-11-11",
+          "value": 88.66
+        },
+        {
+          "date": "2026-11-12",
+          "value": 87.78
+        },
+        {
+          "date": "2026-11-13",
+          "value": 86.8
+        },
+        {
+          "date": "2026-11-16",
+          "value": 85.57
+        },
+        {
+          "date": "2026-11-17",
+          "value": 85.41
+        },
+        {
+          "date": "2026-11-18",
+          "value": 85.48
+        },
+        {
+          "date": "2026-11-19",
+          "value": 85.45
+        },
+        {
+          "date": "2026-11-20",
+          "value": 84.18
+        },
+        {
+          "date": "2026-11-23",
+          "value": 84.66
+        },
+        {
+          "date": "2026-11-24",
+          "value": 84.64
+        },
+        {
+          "date": "2026-11-25",
+          "value": 82.84
+        },
+        {
+          "date": "2026-11-26",
+          "value": 82.77
+        },
+        {
+          "date": "2026-11-27",
+          "value": 86.88
+        },
+        {
+          "date": "2026-11-30",
+          "value": 88.49
+        },
+        {
+          "date": "2026-12-01",
+          "value": 87.77
+        },
+        {
+          "date": "2026-12-02",
+          "value": 87.87
+        },
+        {
+          "date": "2026-12-03",
+          "value": 87.69
+        },
+        {
+          "date": "2026-12-04",
+          "value": 86.18
+        }
+      ],
+      "012734": [
+        {
+          "date": "2026-09-07",
+          "value": 100.0
+        },
+        {
+          "date": "2026-09-08",
+          "value": 98.65
+        },
+        {
+          "date": "2026-09-09",
+          "value": 98.15
+        },
+        {
+          "date": "2026-09-10",
+          "value": 97.09
+        },
+        {
+          "date": "2026-09-11",
+          "value": 96.98
+        },
+        {
+          "date": "2026-09-14",
+          "value": 95.27
+        },
+        {
+          "date": "2026-09-15",
+          "value": 95.39
+        },
+        {
+          "date": "2026-09-16",
+          "value": 98.43
+        },
+        {
+          "date": "2026-09-17",
+          "value": 98.02
+        },
+        {
+          "date": "2026-09-18",
+          "value": 100.57
+        },
+        {
+          "date": "2026-09-21",
+          "value": 101.6
+        },
+        {
+          "date": "2026-09-22",
+          "value": 103.14
+        },
+        {
+          "date": "2026-09-23",
+          "value": 102.39
+        },
+        {
+          "date": "2026-09-24",
+          "value": 100.46
+        },
+        {
+          "date": "2026-09-28",
+          "value": 96.17
+        },
+        {
+          "date": "2026-09-29",
+          "value": 96.33
+        },
+        {
+          "date": "2026-09-30",
+          "value": 94.9
+        },
+        {
+          "date": "2026-10-08",
+          "value": 92.08
+        },
+        {
+          "date": "2026-10-09",
+          "value": 92.22
+        },
+        {
+          "date": "2026-10-12",
+          "value": 89.58
+        },
+        {
+          "date": "2026-10-13",
+          "value": 89.29
+        },
+        {
+          "date": "2026-10-14",
+          "value": 86.32
+        },
+        {
+          "date": "2026-10-15",
+          "value": 83.37
+        },
+        {
+          "date": "2026-10-16",
+          "value": 83.71
+        },
+        {
+          "date": "2026-10-19",
+          "value": 84.02
+        },
+        {
+          "date": "2026-10-20",
+          "value": 84.98
+        },
+        {
+          "date": "2026-10-21",
+          "value": 85.61
+        },
+        {
+          "date": "2026-10-22",
+          "value": 82.91
+        },
+        {
+          "date": "2026-10-23",
+          "value": 86.3
+        },
+        {
+          "date": "2026-10-26",
+          "value": 85.52
+        },
+        {
+          "date": "2026-10-27",
+          "value": 82.38
+        },
+        {
+          "date": "2026-10-28",
+          "value": 85.02
+        },
+        {
+          "date": "2026-10-29",
+          "value": 81.54
+        },
+        {
+          "date": "2026-10-30",
+          "value": 77.42
+        },
+        {
+          "date": "2026-11-02",
+          "value": 78.96
+        },
+        {
+          "date": "2026-11-03",
+          "value": 75.63
+        },
+        {
+          "date": "2026-11-04",
+          "value": 80.83
+        },
+        {
+          "date": "2026-11-05",
+          "value": 81.7
+        },
+        {
+          "date": "2026-11-06",
+          "value": 78.68
+        },
+        {
+          "date": "2026-11-09",
+          "value": 79.27
+        },
+        {
+          "date": "2026-11-10",
+          "value": 80.56
+        },
+        {
+          "date": "2026-11-11",
+          "value": 83.23
+        },
+        {
+          "date": "2026-11-12",
+          "value": 82.48
+        },
+        {
+          "date": "2026-11-13",
+          "value": 80.97
+        },
+        {
+          "date": "2026-11-16",
+          "value": 77.02
+        },
+        {
+          "date": "2026-11-17",
+          "value": 75.88
+        },
+        {
+          "date": "2026-11-18",
+          "value": 76.89
+        },
+        {
+          "date": "2026-11-19",
+          "value": 75.4
+        },
+        {
+          "date": "2026-11-20",
+          "value": 72.14
+        },
+        {
+          "date": "2026-11-23",
+          "value": 74.01
+        },
+        {
+          "date": "2026-11-24",
+          "value": 74.49
+        },
+        {
+          "date": "2026-11-25",
+          "value": 71.67
+        },
+        {
+          "date": "2026-11-26",
+          "value": 71.71
+        },
+        {
+          "date": "2026-11-27",
+          "value": 80.29
+        },
+        {
+          "date": "2026-11-30",
+          "value": 83.78
+        },
+        {
+          "date": "2026-12-01",
+          "value": 81.57
+        },
+        {
+          "date": "2026-12-02",
+          "value": 83.41
+        },
+        {
+          "date": "2026-12-03",
+          "value": 82.64
+        },
+        {
+          "date": "2026-12-04",
+          "value": 80.3
+        }
+      ],
+      "008326": [
+        {
+          "date": "2026-09-07",
+          "value": 100.0
+        },
+        {
+          "date": "2026-09-08",
+          "value": 99.3
+        },
+        {
+          "date": "2026-09-09",
+          "value": 100.61
+        },
+        {
+          "date": "2026-09-10",
+          "value": 100.14
+        },
+        {
+          "date": "2026-09-11",
+          "value": 100.6
+        },
+        {
+          "date": "2026-09-14",
+          "value": 98.43
+        },
+        {
+          "date": "2026-09-15",
+          "value": 98.01
+        },
+        {
+          "date": "2026-09-16",
+          "value": 102.31
+        },
+        {
+          "date": "2026-09-17",
+          "value": 102.49
+        },
+        {
+          "date": "2026-09-18",
+          "value": 104.8
+        },
+        {
+          "date": "2026-09-21",
+          "value": 105.68
+        },
+        {
+          "date": "2026-09-22",
+          "value": 104.94
+        },
+        {
+          "date": "2026-09-23",
+          "value": 104.26
+        },
+        {
+          "date": "2026-09-24",
+          "value": 101.1
+        },
+        {
+          "date": "2026-09-28",
+          "value": 93.57
+        },
+        {
+          "date": "2026-09-29",
+          "value": 94.46
+        },
+        {
+          "date": "2026-09-30",
+          "value": 93.67
+        },
+        {
+          "date": "2026-10-08",
+          "value": 88.63
+        },
+        {
+          "date": "2026-10-09",
+          "value": 87.1
+        },
+        {
+          "date": "2026-10-12",
+          "value": 82.89
+        },
+        {
+          "date": "2026-10-13",
+          "value": 84.74
+        },
+        {
+          "date": "2026-10-14",
+          "value": 81.77
+        },
+        {
+          "date": "2026-10-15",
+          "value": 78.11
+        },
+        {
+          "date": "2026-10-16",
+          "value": 77.65
+        },
+        {
+          "date": "2026-10-19",
+          "value": 77.32
+        },
+        {
+          "date": "2026-10-20",
+          "value": 77.46
+        },
+        {
+          "date": "2026-10-21",
+          "value": 78.92
+        },
+        {
+          "date": "2026-10-22",
+          "value": 74.14
+        },
+        {
+          "date": "2026-10-23",
+          "value": 75.13
+        },
+        {
+          "date": "2026-10-26",
+          "value": 71.78
+        },
+        {
+          "date": "2026-10-27",
+          "value": 69.49
+        },
+        {
+          "date": "2026-10-28",
+          "value": 72.77
+        },
+        {
+          "date": "2026-10-29",
+          "value": 66.73
+        },
+        {
+          "date": "2026-10-30",
+          "value": 62.01
+        },
+        {
+          "date": "2026-11-02",
+          "value": 62.26
+        },
+        {
+          "date": "2026-11-03",
+          "value": 57.57
+        },
+        {
+          "date": "2026-11-04",
+          "value": 62.61
+        },
+        {
+          "date": "2026-11-05",
+          "value": 61.5
+        },
+        {
+          "date": "2026-11-06",
+          "value": 57.8
+        },
+        {
+          "date": "2026-11-09",
+          "value": 58.96
+        },
+        {
+          "date": "2026-11-10",
+          "value": 60.52
+        },
+        {
+          "date": "2026-11-11",
+          "value": 65.46
+        },
+        {
+          "date": "2026-11-12",
+          "value": 64.34
+        },
+        {
+          "date": "2026-11-13",
+          "value": 60.26
+        },
+        {
+          "date": "2026-11-16",
+          "value": 55.43
+        },
+        {
+          "date": "2026-11-17",
+          "value": 54.16
+        },
+        {
+          "date": "2026-11-18",
+          "value": 55.86
+        },
+        {
+          "date": "2026-11-19",
+          "value": 55.57
+        },
+        {
+          "date": "2026-11-20",
+          "value": 52.91
+        },
+        {
+          "date": "2026-11-23",
+          "value": 55.38
+        },
+        {
+          "date": "2026-11-24",
+          "value": 55.65
+        },
+        {
+          "date": "2026-11-25",
+          "value": 53.68
+        },
+        {
+          "date": "2026-11-26",
+          "value": 54.83
+        },
+        {
+          "date": "2026-11-27",
+          "value": 62.0
+        },
+        {
+          "date": "2026-11-30",
+          "value": 66.33
+        },
+        {
+          "date": "2026-12-01",
+          "value": 64.78
+        },
+        {
+          "date": "2026-12-02",
+          "value": 66.57
+        },
+        {
+          "date": "2026-12-03",
+          "value": 66.1
+        },
+        {
+          "date": "2026-12-04",
+          "value": 61.8
+        }
+      ],
+      "016370": [
+        {
+          "date": "2026-09-07",
+          "value": 100.0
+        },
+        {
+          "date": "2026-09-08",
+          "value": 99.72
+        },
+        {
+          "date": "2026-09-09",
+          "value": 100.81
+        },
+        {
+          "date": "2026-09-10",
+          "value": 101.48
+        },
+        {
+          "date": "2026-09-11",
+          "value": 100.92
+        },
+        {
+          "date": "2026-09-14",
+          "value": 98.39
+        },
+        {
+          "date": "2026-09-15",
+          "value": 98.11
+        },
+        {
+          "date": "2026-09-16",
+          "value": 103.17
+        },
+        {
+          "date": "2026-09-17",
+          "value": 103.46
+        },
+        {
+          "date": "2026-09-18",
+          "value": 105.98
+        },
+        {
+          "date": "2026-09-21",
+          "value": 106.83
+        },
+        {
+          "date": "2026-09-22",
+          "value": 105.01
+        },
+        {
+          "date": "2026-09-23",
+          "value": 105.0
+        },
+        {
+          "date": "2026-09-24",
+          "value": 101.87
+        },
+        {
+          "date": "2026-09-28",
+          "value": 93.94
+        },
+        {
+          "date": "2026-09-29",
+          "value": 95.57
+        },
+        {
+          "date": "2026-09-30",
+          "value": 95.59
+        },
+        {
+          "date": "2026-10-08",
+          "value": 88.36
+        },
+        {
+          "date": "2026-10-09",
+          "value": 87.28
+        },
+        {
+          "date": "2026-10-12",
+          "value": 82.78
+        },
+        {
+          "date": "2026-10-13",
+          "value": 85.31
+        },
+        {
+          "date": "2026-10-14",
+          "value": 81.87
+        },
+        {
+          "date": "2026-10-15",
+          "value": 77.49
+        },
+        {
+          "date": "2026-10-16",
+          "value": 76.64
+        },
+        {
+          "date": "2026-10-19",
+          "value": 76.04
+        },
+        {
+          "date": "2026-10-20",
+          "value": 75.91
+        },
+        {
+          "date": "2026-10-21",
+          "value": 77.78
+        },
+        {
+          "date": "2026-10-22",
+          "value": 71.9
+        },
+        {
+          "date": "2026-10-23",
+          "value": 72.73
+        },
+        {
+          "date": "2026-10-26",
+          "value": 69.47
+        },
+        {
+          "date": "2026-10-27",
+          "value": 67.38
+        },
+        {
+          "date": "2026-10-28",
+          "value": 71.56
+        },
+        {
+          "date": "2026-10-29",
+          "value": 63.98
+        },
+        {
+          "date": "2026-10-30",
+          "value": 59.18
+        },
+        {
+          "date": "2026-11-02",
+          "value": 59.2
+        },
+        {
+          "date": "2026-11-03",
+          "value": 53.2
+        },
+        {
+          "date": "2026-11-04",
+          "value": 58.68
+        },
+        {
+          "date": "2026-11-05",
+          "value": 56.0
+        },
+        {
+          "date": "2026-11-06",
+          "value": 52.11
+        },
+        {
+          "date": "2026-11-09",
+          "value": 52.76
+        },
+        {
+          "date": "2026-11-10",
+          "value": 54.33
+        },
+        {
+          "date": "2026-11-11",
+          "value": 60.3
+        },
+        {
+          "date": "2026-11-12",
+          "value": 59.61
+        },
+        {
+          "date": "2026-11-13",
+          "value": 55.51
+        },
+        {
+          "date": "2026-11-16",
+          "value": 50.65
+        },
+        {
+          "date": "2026-11-17",
+          "value": 49.21
+        },
+        {
+          "date": "2026-11-18",
+          "value": 49.98
+        },
+        {
+          "date": "2026-11-19",
+          "value": 50.24
+        },
+        {
+          "date": "2026-11-20",
+          "value": 47.6
+        },
+        {
+          "date": "2026-11-23",
+          "value": 49.95
+        },
+        {
+          "date": "2026-11-24",
+          "value": 50.16
+        },
+        {
+          "date": "2026-11-25",
+          "value": 49.11
+        },
+        {
+          "date": "2026-11-26",
+          "value": 49.95
+        },
+        {
+          "date": "2026-11-27",
+          "value": 57.92
+        },
+        {
+          "date": "2026-11-30",
+          "value": 62.04
+        },
+        {
+          "date": "2026-12-01",
+          "value": 60.35
+        },
+        {
+          "date": "2026-12-02",
+          "value": 61.88
+        },
+        {
+          "date": "2026-12-03",
+          "value": 62.06
+        },
+        {
+          "date": "2026-12-04",
+          "value": 57.59
+        }
+      ],
+      "012043": [
+        {
+          "date": "2026-09-07",
+          "value": 100.0
+        },
+        {
+          "date": "2026-09-08",
+          "value": 99.75
+        },
+        {
+          "date": "2026-09-09",
+          "value": 98.68
+        },
+        {
+          "date": "2026-09-10",
+          "value": 96.84
+        },
+        {
+          "date": "2026-09-11",
+          "value": 95.34
+        },
+        {
+          "date": "2026-09-14",
+          "value": 95.31
+        },
+        {
+          "date": "2026-09-15",
+          "value": 94.91
+        },
+        {
+          "date": "2026-09-16",
+          "value": 94.8
+        },
+        {
+          "date": "2026-09-17",
+          "value": 94.58
+        },
+        {
+          "date": "2026-09-18",
+          "value": 95.23
+        },
+        {
+          "date": "2026-09-21",
+          "value": 96.32
+        },
+        {
+          "date": "2026-09-22",
+          "value": 96.23
+        },
+        {
+          "date": "2026-09-23",
+          "value": 96.21
+        },
+        {
+          "date": "2026-09-24",
+          "value": 94.6
+        },
+        {
+          "date": "2026-09-28",
+          "value": 94.35
+        },
+        {
+          "date": "2026-09-29",
+          "value": 93.97
+        },
+        {
+          "date": "2026-09-30",
+          "value": 96.41
+        },
+        {
+          "date": "2026-10-08",
+          "value": 96.39
+        },
+        {
+          "date": "2026-10-09",
+          "value": 96.79
+        },
+        {
+          "date": "2026-10-12",
+          "value": 96.91
+        },
+        {
+          "date": "2026-10-13",
+          "value": 96.01
+        },
+        {
+          "date": "2026-10-14",
+          "value": 95.76
+        },
+        {
+          "date": "2026-10-15",
+          "value": 96.5
+        },
+        {
+          "date": "2026-10-16",
+          "value": 97.35
+        },
+        {
+          "date": "2026-10-19",
+          "value": 97.85
+        },
+        {
+          "date": "2026-10-20",
+          "value": 97.09
+        },
+        {
+          "date": "2026-10-21",
+          "value": 94.8
+        },
+        {
+          "date": "2026-10-22",
+          "value": 93.59
+        },
+        {
+          "date": "2026-10-23",
+          "value": 95.88
+        },
+        {
+          "date": "2026-10-26",
+          "value": 97.38
+        },
+        {
+          "date": "2026-10-27",
+          "value": 96.01
+        },
+        {
+          "date": "2026-10-28",
+          "value": 94.31
+        },
+        {
+          "date": "2026-10-29",
+          "value": 95.45
+        },
+        {
+          "date": "2026-10-30",
+          "value": 100.11
+        },
+        {
+          "date": "2026-11-02",
+          "value": 103.5
+        },
+        {
+          "date": "2026-11-03",
+          "value": 105.16
+        },
+        {
+          "date": "2026-11-04",
+          "value": 103.3
+        },
+        {
+          "date": "2026-11-05",
+          "value": 104.73
+        },
+        {
+          "date": "2026-11-06",
+          "value": 104.1
+        },
+        {
+          "date": "2026-11-09",
+          "value": 103.38
+        },
+        {
+          "date": "2026-11-10",
+          "value": 103.23
+        },
+        {
+          "date": "2026-11-11",
+          "value": 100.27
+        },
+        {
+          "date": "2026-11-12",
+          "value": 100.52
+        },
+        {
+          "date": "2026-11-13",
+          "value": 102.17
+        },
+        {
+          "date": "2026-11-16",
+          "value": 103.18
+        },
+        {
+          "date": "2026-11-17",
+          "value": 103.56
+        },
+        {
+          "date": "2026-11-18",
+          "value": 102.24
+        },
+        {
+          "date": "2026-11-19",
+          "value": 102.24
+        },
+        {
+          "date": "2026-11-20",
+          "value": 100.54
+        },
+        {
+          "date": "2026-11-23",
+          "value": 100.4
+        },
+        {
+          "date": "2026-11-24",
+          "value": 100.25
+        },
+        {
+          "date": "2026-11-25",
+          "value": 101.12
+        },
+        {
+          "date": "2026-11-26",
+          "value": 100.11
+        },
+        {
+          "date": "2026-11-27",
+          "value": 101.12
+        },
+        {
+          "date": "2026-11-30",
+          "value": 101.19
+        },
+        {
+          "date": "2026-12-01",
+          "value": 101.75
+        },
+        {
+          "date": "2026-12-02",
+          "value": 103.86
+        },
+        {
+          "date": "2026-12-03",
+          "value": 103.86
+        },
+        {
+          "date": "2026-12-04",
+          "value": 106.19
+        }
+      ]
+    },
+    "portfolio_return_indexed": [
+      {
+        "date": "2026-09-07",
+        "value": 100.0
+      },
+      {
+        "date": "2026-09-08",
+        "value": 100.08
+      },
+      {
+        "date": "2026-09-09",
+        "value": 99.61
+      },
+      {
+        "date": "2026-09-10",
+        "value": 98.76
+      },
+      {
+        "date": "2026-09-11",
+        "value": 97.43
+      },
+      {
+        "date": "2026-09-14",
+        "value": 98.02
+      },
+      {
+        "date": "2026-09-15",
+        "value": 97.3
+      },
+      {
+        "date": "2026-09-16",
+        "value": 97.92
+      },
+      {
+        "date": "2026-09-17",
+        "value": 97.96
+      },
+      {
+        "date": "2026-09-18",
+        "value": 99.0
+      },
+      {
+        "date": "2026-09-21",
+        "value": 100.29
+      },
+      {
+        "date": "2026-09-22",
+        "value": 100.14
+      },
+      {
+        "date": "2026-09-23",
+        "value": 100.0
+      },
+      {
+        "date": "2026-09-24",
+        "value": 98.07
+      },
+      {
+        "date": "2026-09-28",
+        "value": 96.5
+      },
+      {
+        "date": "2026-09-29",
+        "value": 96.61
+      },
+      {
+        "date": "2026-09-30",
+        "value": 97.85
+      },
+      {
+        "date": "2026-10-08",
+        "value": 95.58
+      },
+      {
+        "date": "2026-10-09",
+        "value": 95.99
+      },
+      {
+        "date": "2026-10-12",
+        "value": 94.95
+      },
+      {
+        "date": "2026-10-13",
+        "value": 94.46
+      },
+      {
+        "date": "2026-10-14",
+        "value": 93.11
+      },
+      {
+        "date": "2026-10-15",
+        "value": 92.25
+      },
+      {
+        "date": "2026-10-16",
+        "value": 92.12
+      },
+      {
+        "date": "2026-10-19",
+        "value": 92.75
+      },
+      {
+        "date": "2026-10-20",
+        "value": 93.14
+      },
+      {
+        "date": "2026-10-21",
+        "value": 92.78
+      },
+      {
+        "date": "2026-10-22",
+        "value": 91.05
+      },
+      {
+        "date": "2026-10-23",
+        "value": 92.84
+      },
+      {
+        "date": "2026-10-26",
+        "value": 92.77
+      },
+      {
+        "date": "2026-10-27",
+        "value": 90.85
+      },
+      {
+        "date": "2026-10-28",
+        "value": 92.15
+      },
+      {
+        "date": "2026-10-29",
+        "value": 91.15
+      },
+      {
+        "date": "2026-10-30",
+        "value": 89.98
+      },
+      {
+        "date": "2026-11-02",
+        "value": 90.56
+      },
+      {
+        "date": "2026-11-03",
+        "value": 90.09
+      },
+      {
+        "date": "2026-11-04",
+        "value": 93.3
+      },
+      {
+        "date": "2026-11-05",
+        "value": 94.8
+      },
+      {
+        "date": "2026-11-06",
+        "value": 93.11
+      },
+      {
+        "date": "2026-11-09",
+        "value": 93.36
+      },
+      {
+        "date": "2026-11-10",
+        "value": 93.64
+      },
+      {
+        "date": "2026-11-11",
+        "value": 93.54
+      },
+      {
+        "date": "2026-11-12",
+        "value": 92.26
+      },
+      {
+        "date": "2026-11-13",
+        "value": 91.14
+      },
+      {
+        "date": "2026-11-16",
+        "value": 89.84
+      },
+      {
+        "date": "2026-11-17",
+        "value": 89.34
+      },
+      {
+        "date": "2026-11-18",
+        "value": 88.55
+      },
+      {
+        "date": "2026-11-19",
+        "value": 88.21
+      },
+      {
+        "date": "2026-11-20",
+        "value": 85.98
+      },
+      {
+        "date": "2026-11-23",
+        "value": 87.88
+      },
+      {
+        "date": "2026-11-24",
+        "value": 87.54
+      },
+      {
+        "date": "2026-11-25",
+        "value": 85.83
+      },
+      {
+        "date": "2026-11-26",
+        "value": 85.59
+      },
+      {
+        "date": "2026-11-27",
+        "value": 89.65
+      },
+      {
+        "date": "2026-11-30",
+        "value": 91.35
+      },
+      {
+        "date": "2026-12-01",
+        "value": 90.27
+      },
+      {
+        "date": "2026-12-02",
+        "value": 90.16
+      },
+      {
+        "date": "2026-12-03",
+        "value": 90.28
+      },
+      {
+        "date": "2026-12-04",
+        "value": 89.14
+      }
+    ],
+    "portfolio_market_value": [
+      {
+        "date": "2026-09-07",
+        "value": 18453.08
+      },
+      {
+        "date": "2026-09-08",
+        "value": 18467.6
+      },
+      {
+        "date": "2026-09-09",
+        "value": 18381.4
+      },
+      {
+        "date": "2026-09-10",
+        "value": 18225.06
+      },
+      {
+        "date": "2026-09-11",
+        "value": 17978.37
+      },
+      {
+        "date": "2026-09-14",
+        "value": 18088.25
+      },
+      {
+        "date": "2026-09-15",
+        "value": 17955.65
+      },
+      {
+        "date": "2026-09-16",
+        "value": 18068.56
+      },
+      {
+        "date": "2026-09-17",
+        "value": 18075.8
+      },
+      {
+        "date": "2026-09-18",
+        "value": 18269.01
+      },
+      {
+        "date": "2026-09-21",
+        "value": 18507.5
+      },
+      {
+        "date": "2026-09-22",
+        "value": 18478.9
+      },
+      {
+        "date": "2026-09-23",
+        "value": 18453.27
+      },
+      {
+        "date": "2026-09-24",
+        "value": 18096.95
+      },
+      {
+        "date": "2026-09-28",
+        "value": 17807.22
+      },
+      {
+        "date": "2026-09-29",
+        "value": 17827.88
+      },
+      {
+        "date": "2026-09-30",
+        "value": 18055.99
+      },
+      {
+        "date": "2026-10-08",
+        "value": 17636.86
+      },
+      {
+        "date": "2026-10-09",
+        "value": 17713.08
+      },
+      {
+        "date": "2026-10-12",
+        "value": 17520.89
+      },
+      {
+        "date": "2026-10-13",
+        "value": 17430.39
+      },
+      {
+        "date": "2026-10-14",
+        "value": 17182.48
+      },
+      {
+        "date": "2026-10-15",
+        "value": 17022.53
+      },
+      {
+        "date": "2026-10-16",
+        "value": 16998.36
+      },
+      {
+        "date": "2026-10-19",
+        "value": 17115.35
+      },
+      {
+        "date": "2026-10-20",
+        "value": 17187.6
+      },
+      {
+        "date": "2026-10-21",
+        "value": 17120.69
+      },
+      {
+        "date": "2026-10-22",
+        "value": 16800.82
+      },
+      {
+        "date": "2026-10-23",
+        "value": 17131.07
+      },
+      {
+        "date": "2026-10-26",
+        "value": 17118.29
+      },
+      {
+        "date": "2026-10-27",
+        "value": 16764.08
+      },
+      {
+        "date": "2026-10-28",
+        "value": 17004.87
+      },
+      {
+        "date": "2026-10-29",
+        "value": 16819.84
+      },
+      {
+        "date": "2026-10-30",
+        "value": 16604.25
+      },
+      {
+        "date": "2026-11-02",
+        "value": 16711.32
+      },
+      {
+        "date": "2026-11-03",
+        "value": 16625.29
+      },
+      {
+        "date": "2026-11-04",
+        "value": 17217.16
+      },
+      {
+        "date": "2026-11-05",
+        "value": 17494.25
+      },
+      {
+        "date": "2026-11-06",
+        "value": 17181.88
+      },
+      {
+        "date": "2026-11-09",
+        "value": 17227.77
+      },
+      {
+        "date": "2026-11-10",
+        "value": 17279.63
+      },
+      {
+        "date": "2026-11-11",
+        "value": 17260.64
+      },
+      {
+        "date": "2026-11-12",
+        "value": 17025.02
+      },
+      {
+        "date": "2026-11-13",
+        "value": 16817.56
+      },
+      {
+        "date": "2026-11-16",
+        "value": 16578.83
+      },
+      {
+        "date": "2026-11-17",
+        "value": 16485.68
+      },
+      {
+        "date": "2026-11-18",
+        "value": 16340.62
+      },
+      {
+        "date": "2026-11-19",
+        "value": 16277.79
+      },
+      {
+        "date": "2026-11-20",
+        "value": 15866.08
+      },
+      {
+        "date": "2026-11-23",
+        "value": 16216.25
+      },
+      {
+        "date": "2026-11-24",
+        "value": 16153.09
+      },
+      {
+        "date": "2026-11-25",
+        "value": 15838.28
+      },
+      {
+        "date": "2026-11-26",
+        "value": 15793.33
+      },
+      {
+        "date": "2026-11-27",
+        "value": 16543.63
+      },
+      {
+        "date": "2026-11-30",
+        "value": 16857.06
+      },
+      {
+        "date": "2026-12-01",
+        "value": 16658.44
+      },
+      {
+        "date": "2026-12-02",
+        "value": 16637.3
+      },
+      {
+        "date": "2026-12-03",
+        "value": 16659.66
+      },
+      {
+        "date": "2026-12-04",
+        "value": 16448.33
+      }
+    ],
+    "benchmark_return_indexed": [],
+    "benchmark_raw": []
+  },
+  "batch_state": {
+    "start_date": "2026-07-08",
+    "budget_cny": 5000.0,
+    "batch_schedule": [
+      {
+        "batch": 1,
+        "day_offset": 0,
+        "label": "第1批（建议 T+0 日起）",
+        "items": [
+          {
+            "fund_code": "110020",
+            "fund_name": "易方达沪深300ETF联接A",
+            "action": "buy",
+            "amount_cny": 791.67
+          },
+          {
+            "fund_code": "022430",
+            "fund_name": "华夏中证A500ETF联接A",
+            "action": "buy",
+            "amount_cny": 791.66
+          }
+        ],
+        "batch_total_cny": 1583.33
+      },
+      {
+        "batch": 2,
+        "day_offset": 7,
+        "label": "第2批（建议 T+7 日起）",
+        "items": [
+          {
+            "fund_code": "110020",
+            "fund_name": "易方达沪深300ETF联接A",
+            "action": "buy",
+            "amount_cny": 791.67
+          },
+          {
+            "fund_code": "022430",
+            "fund_name": "华夏中证A500ETF联接A",
+            "action": "buy",
+            "amount_cny": 791.66
+          }
+        ],
+        "batch_total_cny": 1583.33
+      },
+      {
+        "batch": 3,
+        "day_offset": 14,
+        "label": "第3批（建议 T+14 日起）",
+        "items": [
+          {
+            "fund_code": "110020",
+            "fund_name": "易方达沪深300ETF联接A",
+            "action": "buy",
+            "amount_cny": 791.67
+          },
+          {
+            "fund_code": "022430",
+            "fund_name": "华夏中证A500ETF联接A",
+            "action": "buy",
+            "amount_cny": 791.67
+          }
+        ],
+        "batch_total_cny": 1583.34
+      },
+      {
+        "batch": "daily",
+        "label": "每日定投（与 5000 分批并行）",
+        "items": [
+          {
+            "fund_code": "270042",
+            "action": "dca",
+            "amount_cny": 10.0,
+            "note": "270042 纳指固定日定投10元，不计入本次5000"
+          }
+        ]
+      }
+    ],
+    "sent_offsets": [
+      0,
+      14,
+      7
+    ],
+    "updated_at": "2026-07-08T23:05:00"
+  },
+  "core_satellite": {
+    "core_target_pct": 60.0,
+    "satellite_target_pct": 40.0,
+    "hedge_target_pct": 0.0,
+    "core_actual_pct": 36.3,
+    "core_broad_actual_pct": 35.88,
+    "core_growth_actual_pct": 0.42,
+    "satellite_actual_pct": 63.7,
+    "hedge_actual_pct": 0.0,
+    "unclassified_pct": 0.0,
+    "managed_market_value": 16448.34,
+    "excluded_market_value": 0.0,
+    "exclude_hedge_from_allocation": true,
+    "rebalance_threshold_pct": 5.0,
+    "needs_rebalance": true,
+    "hints": [
+      "定投/旁路仓（如 270042）不计入 60/40 再平衡",
+      "宽基核心（含真宽基+成长增强） 实际 36.3% 低于目标 60%（偏离 -23.7%），建议优先买入 110020 沪深300 与 022430 中证A500",
+      "行业卫星合计 实际 63.7% 高于目标 40%（偏离 +23.7%），建议减卫星、利润转入真宽基（110020/022430）",
+      "卫星层方案 B（双卫星）：目标主仓 25% + 次席 15% = 合计 40%（相对管理仓）",
+      "卫星合计 63.7% 高于 40%，建议减仓，利润优先转入真宽基 110020/022430",
+      "主卫星 012737 广发创新药产业ETF联接A 占管理仓 32.6% 高于目标 25%，建议减至约 25%，腾出份额给次席或回宽基",
+      "卫星超过 2 只（020290），方案 B 仅保留主+次；其余建议减仓并入主/次或转回宽基",
+      "轮动纪律：每月最多换行业 1 次；持有满 30 天再换；换出时先回宽基再进新行业。"
+    ],
+    "satellite_sleeve": {
+      "mode": "dual",
+      "total_target_pct": 40.0,
+      "primary_target_pct": 25.0,
+      "secondary_target_pct": 15.0,
+      "total_actual_pct": 63.7,
+      "primary_actual_pct": 32.59,
+      "secondary_actual_pct": 15.9,
+      "overflow_pct": 15.21,
+      "primary": {
+        "fund_code": "012737",
+        "fund_name": "广发创新药产业ETF联接A",
+        "market_value": 5360.12,
+        "managed_pct": 32.59,
+        "slot": "primary"
+      },
+      "secondary": {
+        "fund_code": "004253",
+        "fund_name": "国泰黄金ETF联接C",
+        "market_value": 2615.64,
+        "managed_pct": 15.9,
+        "slot": "secondary"
+      },
+      "others": [
+        {
+          "fund_code": "020290",
+          "fund_name": "国泰中证机器人ETF联接C",
+          "market_value": 2501.17,
+          "managed_pct": 15.21,
+          "slot": "overflow"
+        }
+      ],
+      "max_rotations_per_month": 1,
+      "min_hold_days": 30,
+      "exit_via_core": true,
+      "candidate_codes": [
+        "004253",
+        "012734",
+        "012737"
+      ],
+      "needs_adjust": true,
+      "hints": [
+        "卫星层方案 B（双卫星）：目标主仓 25% + 次席 15% = 合计 40%（相对管理仓）",
+        "卫星合计 63.7% 高于 40%，建议减仓，利润优先转入真宽基 110020/022430",
+        "主卫星 012737 广发创新药产业ETF联接A 占管理仓 32.6% 高于目标 25%，建议减至约 25%，腾出份额给次席或回宽基",
+        "卫星超过 2 只（020290），方案 B 仅保留主+次；其余建议减仓并入主/次或转回宽基",
+        "轮动纪律：每月最多换行业 1 次；持有满 30 天再换；换出时先回宽基再进新行业。"
+      ]
+    }
+  },
+  "smart_dca": {
+    "core_guidance": {
+      "fund_code": null,
+      "index_code": "000300.SH",
+      "index_name": "沪深300",
+      "pe_ttm": null,
+      "pe_percentile": null,
+      "base_daily_cny": 10.0,
+      "suggested_daily_cny": 10.0,
+      "multiplier": 1.0,
+      "action": "normal",
+      "hint": "A 股指数估值暂不可用；宽基加仓可参考基础金额，QDII 见下方固定定投"
+    },
+    "dca_funds": [
+      {
+        "fund_code": "270042",
+        "index_code": "—",
+        "index_name": "海外 QDII",
+        "pe_ttm": null,
+        "pe_percentile": null,
+        "base_daily_cny": 10.0,
+        "suggested_daily_cny": 10.0,
+        "multiplier": 1.0,
+        "action": "fixed",
+        "hint": "270042 纳指 QDII 固定 10 元/天，不随 A 股 PE 分位调整"
+      }
+    ]
+  },
+  "strategy_summary": {
+    "framework": "core_satellite",
+    "core_target_ratio": 0.6,
+    "satellite_target_ratio": 0.4,
+    "stop_loss_enabled": false,
+    "take_profit_ratio": 0.2,
+    "take_profit_steps": [
+      0.15,
+      0.2,
+      0.3
+    ],
+    "relax_caps_below": 5000,
+    "benchmark_index": "000300.SH"
+  },
+  "report_dates": [
+    "2026-12-06",
+    "2026-12-05",
+    "2026-12-04",
+    "2026-12-03",
+    "2026-12-02",
+    "2026-12-01",
+    "2026-11-30",
+    "2026-11-29",
+    "2026-11-28",
+    "2026-11-27",
+    "2026-11-26",
+    "2026-11-25",
+    "2026-11-24",
+    "2026-11-23",
+    "2026-11-22",
+    "2026-11-21",
+    "2026-11-20",
+    "2026-11-19",
+    "2026-11-18",
+    "2026-11-17",
+    "2026-11-16",
+    "2026-11-15",
+    "2026-11-14",
+    "2026-11-13",
+    "2026-11-12",
+    "2026-11-11",
+    "2026-11-10",
+    "2026-11-09",
+    "2026-11-08",
+    "2026-11-07",
+    "2026-11-06",
+    "2026-11-05",
+    "2026-11-04",
+    "2026-11-03",
+    "2026-11-02",
+    "2026-11-01",
+    "2026-10-31",
+    "2026-10-30",
+    "2026-10-29",
+    "2026-10-28",
+    "2026-10-27",
+    "2026-10-26",
+    "2026-10-25",
+    "2026-10-24",
+    "2026-10-23",
+    "2026-10-22",
+    "2026-10-21",
+    "2026-10-20",
+    "2026-10-19",
+    "2026-10-18",
+    "2026-10-17",
+    "2026-10-16",
+    "2026-10-15",
+    "2026-10-14",
+    "2026-10-13",
+    "2026-10-12",
+    "2026-10-11",
+    "2026-10-10",
+    "2026-10-09",
+    "2026-10-08",
+    "2026-10-07",
+    "2026-10-06",
+    "2026-10-05",
+    "2026-10-04",
+    "2026-10-03",
+    "2026-10-02",
+    "2026-10-01",
+    "2026-09-30",
+    "2026-09-29",
+    "2026-09-28",
+    "2026-09-27",
+    "2026-09-26",
+    "2026-09-25",
+    "2026-09-24",
+    "2026-09-22",
+    "2026-09-21",
+    "2026-09-20",
+    "2026-09-19",
+    "2026-09-18",
+    "2026-09-17",
+    "2026-09-16",
+    "2026-09-15",
+    "2026-09-14",
+    "2026-09-13",
+    "2026-09-12",
+    "2026-09-11",
+    "2026-09-10",
+    "2026-09-09",
+    "2026-09-08",
+    "2026-09-07",
+    "2026-09-06",
+    "2026-09-05",
+    "2026-09-04",
+    "2026-09-03",
+    "2026-09-02",
+    "2026-09-01",
+    "2026-08-31",
+    "2026-08-30",
+    "2026-08-29",
+    "2026-08-28",
+    "2026-08-27",
+    "2026-08-26",
+    "2026-08-25",
+    "2026-08-24",
+    "2026-08-23",
+    "2026-08-22",
+    "2026-08-21",
+    "2026-08-20",
+    "2026-08-19",
+    "2026-08-18",
+    "2026-08-17",
+    "2026-08-16",
+    "2026-08-15",
+    "2026-08-14",
+    "2026-08-13",
+    "2026-08-12",
+    "2026-08-10",
+    "2026-08-06",
+    "2026-08-05",
+    "2026-08-04",
+    "2026-08-02",
+    "2026-08-01",
+    "2026-07-31",
+    "2026-07-30",
+    "2026-07-29",
+    "2026-07-28",
+    "2026-07-27",
+    "2026-07-26",
+    "2026-07-25",
+    "2026-07-24",
+    "2026-07-23",
+    "2026-07-22",
+    "2026-07-21",
+    "2026-07-20",
+    "2026-07-19",
+    "2026-07-18",
+    "2026-07-17",
+    "2026-07-16",
+    "2026-07-15",
+    "2026-07-14",
+    "2026-07-13",
+    "2026-07-12",
+    "2026-07-11",
+    "2026-07-10",
+    "2026-07-09",
+    "2026-07-08",
+    "2026-07-07",
+    "2026-07-06",
+    "2026-07-05",
+    "2026-07-04",
+    "2026-07-03",
+    "2026-07-02",
+    "2026-07-01",
+    "2026-06-30",
+    "2026-06-29",
+    "2026-06-23",
+    "2026-06-11",
+    "2026-06-10",
+    "2026-06-09",
+    "2026-06-08",
+    "2026-06-07",
+    "2026-06-06",
+    "2026-06-05",
+    "2026-06-04",
+    "2026-06-03",
+    "2026-06-02",
+    "2026-06-01",
+    "2026-05-31",
+    "2026-05-30",
+    "2026-05-29",
+    "2026-05-28",
+    "2026-05-27",
+    "2026-05-26",
+    "2026-05-25",
+    "2026-05-24",
+    "2026-05-23",
+    "2026-05-22",
+    "2026-05-21"
+  ]
+}
